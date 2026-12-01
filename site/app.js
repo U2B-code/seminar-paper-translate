@@ -343,9 +343,33 @@
   function setCtx(on) { document.body.classList.toggle("ctx", on); ctx.checked = on; store("paperCtx", on ? "1" : "0"); }
   ctx.addEventListener("change", function () { setCtx(ctx.checked); });
 
+  // ---- step-by-step guide
+  var helpBtn = document.getElementById("helpBtn");
+  function showHelp() {
+    clearLit();
+    var steps = [
+      "<b>คลิกคำไหนก็ได้</b> ในหน้า paper → การ์ดคำแปลจะเด้งขึ้นมา",
+      "ในการ์ด: <b>ตัวหนาใหญ่</b> = ความหมายใน paper นี้ · <b>ความหมายทั่วไป</b> = ความหมายปกติในพจนานุกรม · <b>กล่องเหลือง “ในบริบทนี้”</b> = คำอธิบายเพิ่มว่าทำไมแปลแบบนี้",
+      "ถ้าคำนั้นเป็นส่วนของวลีเฉพาะ (เช่น <i>Random Forest</i>) การ์ดจะแปลทั้งวลี และไฮไลต์ทุกคำในวลีให้",
+      "ด้านล่างของการ์ด <b>แปลทั้งประโยค</b> = คำแปลประโยคที่คำนั้นอยู่ (ประโยคจะถูกไฮไลต์สีเหลืองบนหน้า)",
+      "<b>คำที่มีเส้นประใต้</b> = คำที่ความหมายใน paper ต่างจากความหมายทั่วไป ควรคลิกดู (ปิด/เปิดได้ที่ช่อง “คำเฉพาะบริบท”)",
+      "กดปุ่ม <b>ไทย</b> มุมขวาบน (หรือกด <kbd>T</kbd>) → ทั้ง paper เป็นภาษาไทยในเลย์เอาต์เดิม · คลิกประโยคไทยเพื่อดูต้นฉบับอังกฤษ · กด <b>EN</b> เพื่อกลับ",
+      "ปุ่ม <b>อธิบาย</b> สีดำบนมุมรูป/ตาราง = คำอธิบายรูปเป็นภาษาไทย · ตารางที่ 1 และ pseudocode รูปที่ 3 <b>คลิกทีละแถว/บรรทัด</b> ได้",
+      "ปิดการ์ด: กด <b>×</b>, กด <kbd>Esc</kbd> หรือคลิกที่ว่าง · บนมือถือการ์ดจะขึ้นด้านล่าง ซูมหน้าด้วยสองนิ้ว"
+    ];
+    var html = '<div class="row head"><span class="tok me">วิธีใช้ทีละขั้น</span></div>' +
+      '<div class="row"><ol class="steps">' + steps.map(function (s) { return "<li>" + s + "</li>"; }).join("") + "</ol></div>" +
+      '<div class="row"><div class="sub">เคล็ดลับ: อ่านรอบแรกเป็นภาษาไทยให้เข้าใจภาพรวม แล้วสลับเป็น EN อ่านต้นฉบับ คลิกเฉพาะคำที่ไม่แน่ใจ</div></div>';
+    openPop(html, helpBtn);
+  }
+  helpBtn.addEventListener("click", function (ev) { ev.stopPropagation(); if (anchorEl === helpBtn) return closePop(); showHelp(); });
+
   render();
   setCtx(store("paperCtx") !== "0");
-  var saved = store("paperLang");
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setLang(saved === "th" ? "th" : "en"); });
-  else setLang(saved === "th" ? "th" : "en");
+  var saved = store("paperLang"), firstVisit = store("paperHelpSeen") !== "1";
+  function start() {
+    setLang(saved === "th" ? "th" : "en");
+    if (firstVisit) { store("paperHelpSeen", "1"); showHelp(); }
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(start); else start();
 })();
