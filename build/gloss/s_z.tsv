@@ -1,0 +1,387 @@
+# forms(|)	pos	meaning in this paper	general meanings	note
+safety	n.	ความปลอดภัย
+same	adj.	เดียวกัน
+sample|samples	n.	ตัวอย่าง (ค่าที่วัดได้ 1 ครั้ง ณ เวลาหนึ่ง)		acceleration sample = ค่าความเร่ง 1 ค่า (ที่ 10 Hz มี 10 ค่าต่อวินาที)
+sampling	n.	การสุ่มตัวอย่าง / การชักตัวอย่างสัญญาณ		sampling frequency 10 Hz = วัดค่า 10 ครั้งต่อวินาที
+sarcopenia	n.	ภาวะมวลกล้ามเนื้อน้อย (ซาร์โคพีเนีย) — มวลและความแข็งแรงกล้ามเนื้อลดลงตามวัย		สาเหตุของภาวะเปราะบางในกลุ่ม OAM
+sarcopenia-related	adj.	ที่เกี่ยวข้องกับภาวะมวลกล้ามเนื้อน้อย
+sarcopenic	adj.	ที่มีภาวะมวลกล้ามเนื้อน้อย
+scenario	n.	สถานการณ์ (กรณีทดสอบ)
+screen	n.	หน้าจอ
+screening	n.	การคัดกรอง (โรค)
+screenshot|screenshots	n.	ภาพหน้าจอ
+sec	abbr.	sec — วินาที
+second	adj./n.	ที่สอง / วินาที
+seconds	n.	วินาที
+section	n.	ส่วน / หัวข้อ (ของบทความ)
+secure	adj.	ปลอดภัย
+secured	v.	ได้รับการรักษาความปลอดภัย
+securely	adv.	อย่างแน่นหนา / มั่นคง
+select|selected	v.	เลือก
+selection	n.	การเลือก
+self-contained	adj.	สมบูรณ์ในตัว (ไม่ต้องพึ่งส่วนอื่น)
+send|sent	v.	ส่ง
+senior	adj.	ผู้สูงอายุ (senior club = ชมรมผู้สูงอายุ)	อาวุโส
+sensing	n./adj.	การตรวจวัด		sensing devices = อุปกรณ์ตรวจวัด
+sensitivity	n.	ความไว (sensitivity = recall: สัดส่วนผู้มีภาวะเปราะบางจริงที่ตรวจพบ)	ความอ่อนไหว
+sensor|sensors	n.	เซนเซอร์ / ตัวตรวจวัด
+sensor-based|sensor-derived|sensor-embedded	adj.	ที่ได้จาก/ใช้/ฝังเซนเซอร์
+sent/received	adj.	ที่ส่ง/รับ
+sentence	n.	ประโยค
+serve|serves|serving	v.	ทำหน้าที่ (เป็น) / ให้บริการ
+server	n.	เซิร์ฟเวอร์ (เครื่องให้บริการ)
+server-side	adj.	ฝั่งเซิร์ฟเวอร์
+service|services	n.	บริการ (ซอฟต์แวร์ที่ให้บริการ) / ศูนย์บริการ		web services = เว็บเซอร์วิส; public health service center = ศูนย์บริการสาธารณสุข
+session	n.	รอบ (การเดิน 1 รอบ)
+set	n./v.	ชุด / ตั้งค่า (set to = กำหนดค่าเป็น)		"a set of UWB anchors" = ชุดแองเคอร์
+setting|settings	n.	สภาพแวดล้อม / บริบทการใช้งาน	การตั้งค่า	"routine healthcare settings" = สถานบริการสุขภาพทั่วไป
+setup	n.	การจัดเตรียม / การตั้งค่า (การทดลอง)
+several	det.	หลาย
+severe	adj.	รุนแรง
+shift	n.	การเปลี่ยนแปลง		demographic shift = การเปลี่ยนแปลงโครงสร้างประชากร
+shoe	n.	รองเท้า
+short-term	adj.	ระยะสั้น
+shorter	adj.	สั้นกว่า
+show|showed|shown|shows	v.	แสดง
+signal|signals	n.	สัญญาณ
+significant	adj.	สำคัญ / มีนัยสำคัญ
+significantly	adv.	อย่างมาก / อย่างมีนัยสำคัญ
+signs	n.	สัญญาณ / อาการบ่งชี้
+similar	adj.	คล้าย
+similarity	n.	ความคล้ายคลึง
+simulate|simulated	v.	จำลอง
+simultaneously	adv.	พร้อมกัน
+single	adj.	เพียงหนึ่ง / เดี่ยว
+sist	abbr.	SiSt — การทดสอบลุกจากเก้าอี้ (Sit-to-Stand)
+sit-to-stand	n.	การลุกจากท่านั่งเป็นท่ายืน
+sitting	n.	การนั่ง
+size|sizes	n.	ขนาด		window size W = จำนวนตัวอย่างในหน้าต่าง
+skeletal	adj.	โครงกระดูก
+sliding	adj.	เลื่อน (sliding window = หน้าต่างเลื่อนทีละตัวอย่าง ซ้อนทับกัน)		ต่างจาก tumbling window ที่ไม่ซ้อนทับ
+slow	adj./v.	ช้า / ชะลอ		"slow the progression" = ชะลอการลุกลาม
+slower	adj.	ช้ากว่า
+slowness	n.	ความเชื่องช้า
+smart	adj.	อัจฉริยะ
+smooth	v.	ทำให้เรียบ (ลดการกระเพื่อมของสัญญาณ)
+social	adj.	ทางสังคม
+society|societies	n.	สังคม		super-aged society = สังคมสูงวัยระดับสุดยอด (ผู้สูงอายุ 65+ เกิน 20%)
+socket	n.	ซ็อกเก็ต (WebSocket = ช่องทางสื่อสารสองทางแบบต่อเนื่อง)		ในต้นฉบับถูกตัดบรรทัดเป็น "Web-Socket"
+software	n.	ซอฟต์แวร์
+solely	adv.	เพียงอย่างเดียว
+solution	n.	ทางออก / วิธีแก้ปัญหา
+some	det.	บาง
+spatial	adj.	เชิงพื้นที่
+specifically	adv.	โดยเฉพาะ / กล่าวคือ
+specified	adj.	ที่กำหนด
+specify	v.	กำหนด
+speed	n.	ความเร็ว		gait speed = ความเร็วการเดิน (เมตร/วินาที)
+split	n.	จุดแบ่ง (ในต้นไม้ตัดสินใจ)	แยก
+square	n.	กำลังสอง (root mean square = RMS)
+ssd	abbr.	SSD — หน่วยเก็บข้อมูลแบบโซลิดสเตต
+stable	adj.	มีเสถียรภาพ / คงที่
+staff|staffs	n.	เจ้าหน้าที่ / บุคลากร	ไม้เท้า	medical staff = บุคลากรทางการแพทย์
+stage|stages	n.	ขั้นตอน
+standard	adj.	มาตรฐาน		Standard deviation = ส่วนเบี่ยงเบนมาตรฐาน
+standing	n.	การยืน
+start	v.	เริ่ม
+startup	n.	การเริ่มต้น (startup delay = การหน่วงเวลาตอนเริ่ม)
+state	n.	สภาวะ / สถานะ	รัฐ	state of the art = องค์ความรู้ล่าสุด; Colorado State University = ชื่อมหาวิทยาลัย
+stateful	adj.	เก็บสถานะ (จำค่าสะสมระหว่างเหตุการณ์ เช่น จำนวนก้าวรวม stepTotal)
+statement	n.	คำแถลง
+stationary	adj.	อยู่กับที่ / ไม่เคลื่อนที่
+statistical	adj.	ทางสถิติ
+statistics	n.	สถิติ
+stay	v.	พักอาศัย
+stemming	v.	เกิดจาก (stemming from)
+step|steps	n.	ก้าว (การก้าวเดิน) / ขั้นตอน		ในตาราง 1 = ก้าวเดิน; "previous step" ในอัลกอริทึม = ขั้นตอนก่อนหน้า
+storage	n.	การจัดเก็บ / พื้นที่เก็บข้อมูล
+store|stores|storing	v.	จัดเก็บ
+stream|streams	n.	กระแสข้อมูล (ข้อมูลที่ไหลเข้ามาต่อเนื่องไม่สิ้นสุด)	ลำธาร	data stream = กระแสข้อมูลจากเซนเซอร์
+stream-processing	adj.	การประมวลผลกระแสข้อมูล
+strength	n.	ความแข็งแรง (ของกล้ามเนื้อ)
+stressors	n.	สิ่งกระตุ้นที่ก่อความเครียดต่อร่างกาย (เช่น ความเจ็บป่วย การผ่าตัด)
+strong	adj.	ดี / แข็งแกร่ง
+structure|structures	n.	โครงสร้าง
+study|studies	n.	งานวิจัย / การศึกษา
+submit|submits|submitted	v.	ส่ง (ข้อมูล/คำค้น/ข้อความ)
+subsequent	adj.	ถัดไป / ต่อมา
+subsequently	adv.	ต่อมา
+successfully	adv.	ได้สำเร็จ
+such	det.	เช่น / ลักษณะนี้ (such as = เช่น)
+sufficient	adj.	เพียงพอ
+suggest|suggested	v.	เสนอแนะ / บ่งชี้
+suited	adj.	เหมาะสม
+summarize|summarized|summarizes	v.	สรุป
+super-aged	adj.	สูงวัยระดับสุดยอด (ประชากรอายุ 65+ มากกว่า 20%)
+superior	adj.	เหนือกว่า
+supervised	adj.	แบบมีผู้สอน (ฝึกด้วยข้อมูลที่มีป้ายกำกับ)	ภายใต้การควบคุมดูแล
+supplementation	n.	การเสริม (protein supplementation = การเสริมโปรตีน)
+support|supported|supporting	n./v.	สนับสนุน / รองรับ		"supported up to 1,000 users" = รองรับผู้ใช้ได้ถึง 1,000 ราย
+svm	abbr.	SVM — ซัพพอร์ตเวกเตอร์แมชชีน (Support Vector Machine) แบบจำลองจำแนกที่หาเส้นแบ่งกลุ่มที่ห่างที่สุด
+symptom|symptoms	n.	อาการ
+syndrome	n.	กลุ่มอาการ		frailty syndrome = กลุ่มอาการเปราะบาง
+system|systems	n.	ระบบ		multiple systems (ทางการแพทย์) = หลายระบบของร่างกาย
+systematic	adj.	อย่างเป็นระบบ
+table	n.	ตาราง
+tag|tags	n.	แท็ก UWB — อุปกรณ์ส่งสัญญาณขนาดเล็กที่ผู้สูงอายุสวมไว้ที่เอว (มีเซนเซอร์วัดความเร่งในตัว)	ป้าย / แท็กคำ	ห้ามแปลว่า "ป้าย"! แท็กส่งสัญญาณ UWB ให้แองเคอร์รับเพื่อหาตำแหน่ง และส่งข้อมูลความเร่งไปด้วย
+take|takes	v.	รับ (takes ... as input) / รับผิดชอบ (take responsibility)
+targeted	adj.	ตรงจุด / เฉพาะเจาะจง
+task	n.	งาน (ภารกิจของแบบจำลอง)		classification task = งานจำแนกประเภท
+tdoa	abbr.	TDoA — ผลต่างเวลาที่สัญญาณมาถึง (Time Difference of Arrival) แองเคอร์แต่ละตัวรับสัญญาณเดียวกันในเวลาต่างกันเล็กน้อย นำมาคำนวณตำแหน่ง
+technical	adj.	ทางเทคนิค
+technique|techniques	n.	เทคนิค / วิธีการ
+technology|technologies	n.	เทคโนโลยี
+tegou	name	Tegou — ชื่อผู้วิจัย (งานอ้างอิง [19])
+ten	num.	สิบ
+term|terms	n.	ด้าน (in terms of = ในแง่ของ)	คำศัพท์ / ภาคเรียน
+test|tests	n.	การทดสอบ
+testing	n.	การทดสอบ
+textmessage	name	TextMessage — ชนิดข้อความแบบข้อความตัวอักษรใน JMS/ActiveMQ
+than	conj.	กว่า
+thank	v.	ขอบคุณ
+thap-charoen	name	ทับเจริญ (ชื่อศูนย์บริการสาธารณสุข 56 กรุงเทพฯ)
+that|which|who	pron./conj.	ที่ / ซึ่ง / ว่า
+the	art.	(คำนำหน้านามชี้เฉพาะ)
+their|them|they	pron.	พวกเขา / ของพวกเขา / สิ่งเหล่านั้น
+then	adv.	จากนั้น / แล้ว
+thereby	adv.	ด้วยเหตุนี้ / จึง
+therefore	adv.	ดังนั้น
+this|these|those	det./pron.	นี้ / เหล่านี้ / เหล่านั้น
+third	adj.	ประการที่สาม
+thread|threads	n.	เธรด (หน่วยการทำงานย่อยของโปรแกรม ใช้จำลองผู้ใช้ 1 คน)	ด้าย
+three	num.	สาม
+three-axis|tri-axial	adj.	3 แกน (X, Y, Z)
+threshold	n.	เกณฑ์ / ค่าขีดแบ่ง		distance threshold 10 m = เดินครบ 10 เมตรจึงประเมิน; adaptive threshold = เกณฑ์ตรวจจับก้าว
+threshold-like	adj.	แบบขีดแบ่ง (ถ้าค่าเกินระดับหนึ่งจะเปลี่ยนกลุ่ม)		เหตุผลที่แบบจำลองต้นไม้ทำได้ดี
+through	prep.	ผ่าน / โดยอาศัย
+throughout	prep.	ตลอด
+throughput	n.	ปริมาณงานที่ระบบประมวลผลได้ต่อหน่วยเวลา (ข้อความ/วินาที)	ปริมาณผลผลิต	สูงสุดราว 332 ข้อความ/วินาที ที่ 1,000 ผู้ใช้
+time	n.	เวลา
+time-based	adj.	ตามเวลา (time-based window = หน้าต่างข้อมูลที่ตัดทุก 3 วินาที)
+timed	adj.	จับเวลา (Timed Up and Go = การทดสอบลุกเดินไปกลับแบบจับเวลา)
+timely	adj.	ทันท่วงที / ทันเวลา
+times	n.	ครั้ง (Five Times Sit-to-Stand = ลุกนั่ง 5 ครั้ง) / เวลา (at all times = ตลอดเวลา)
+timing	n.	ข้อมูลเวลา
+tls/ssl	abbr.	TLS/SSL — โปรโตคอลเข้ารหัสการสื่อสารบนเครือข่าย
+to	prep.	ไปยัง / เพื่อ / ถึง
+together	adv.	ร่วมกัน (together with = ร่วมกับ)
+tool|tools	n.	เครื่องมือ
+toolkit	n.	ชุดเครื่องมือ
+topic	n.	หัวข้อข้อความ (message topic: ช่องทางใน MOM ที่ผู้ส่งเผยแพร่และผู้รับสมัครรับข้อความ)	หัวข้อเรื่อง
+total	adj./n.	ทั้งหมด / ผลรวม
+track	v.	ติดตาม
+tracking	n.	การติดตาม (ตำแหน่ง)
+train|trained	v.	ฝึก (แบบจำลอง ML ด้วยข้อมูล)
+training	n.	การฝึก (แบบจำลอง) / การฝึกออกกำลัง		training dataset = ชุดข้อมูลฝึก; resistance training = การฝึกแรงต้าน
+transaction|transactions	n.	ธุรกรรม (ในที่นี้ = ข้อความที่ประมวลผล)
+transform|transformed|transforms	v.	แปลง
+transition|transitions	n.	การเปลี่ยน (ห้อง)
+transmission	n.	การส่ง (ข้อมูล/ข้อความ)
+transmit|transmits|transmitted|transmitting	v.	ส่ง (สัญญาณ/ข้อมูล)
+transmitter|transmitters	n.	ตัวส่งสัญญาณ
+treatment	n.	การรักษา
+tree|trees	n.	ต้นไม้ (โครงสร้างตัดสินใจในแบบจำลอง ML)
+tree-based	adj.	ที่ใช้ต้นไม้ตัดสินใจ
+trend	n.	แนวโน้ม
+trial	n.	การทดลอง (walking trial = รอบการทดลองเดิน)
+tug	abbr.	TUG — Timed Up and Go (ลุกจากเก้าอี้ เดิน 3 เมตร กลับมานั่ง จับเวลา)
+tumbling	adj.	แบบไม่ซ้อนทับ (tumbling window = หน้าต่างที่ต่อกันเป็นช่วง ๆ ไม่ซ้อนกัน ประมวลผลแล้วเริ่มใหม่)	การตีลังกา / กลิ้ง	ห้ามแปลว่า "ตีลังกา"! ศัพท์ stream processing: เมื่อครบ 10 m ปล่อยผลแล้วเริ่มนับใหม่จากศูนย์
+tuning	n.	การปรับจูน (ค่าไฮเปอร์พารามิเตอร์)
+two	num.	สอง
+two-phase	adj.	2 ระยะ
+type|types	n.	ประเภท
+typical	adj.	ตามปกติ / ทั่วไป
+typically	adv.	โดยทั่วไป / มักจะ
+ubiquitous	adj.	แพร่หลาย / มีอยู่ทุกที่ (ubiquitous computing = คอมพิวเตอร์ฝังอยู่รอบตัว)
+ubuntu	name	Ubuntu — ระบบปฏิบัติการลินุกซ์
+ultra|ultra-wideband|wideband	n.	Ultra-Wideband (UWB) — เทคโนโลยีวิทยุย่านความถี่กว้างมาก ระบุตำแหน่งภายในอาคารได้แม่นระดับเซนติเมตร
+unable	adj.	ไม่สามารถ
+unbiased	adj.	ไม่มีอคติ / ไม่เอนเอียง
+under	prep.	ภายใต้ / ต่ำกว่า
+underlying	adj.	ที่อยู่เบื้องหลัง / พื้นฐาน
+unintentional	adj.	โดยไม่ตั้งใจ
+united	adj.	สหรัฐ / รวม (United Nations = สหประชาชาติ)
+unlike	prep.	ต่างจาก
+unseen	adj.	ที่ไม่เคยเห็น (ข้อมูลใหม่ที่ไม่ได้ใช้ฝึก)
+up	adv.	ขึ้น (up to = สูงสุดถึง)
+updates	v.	อัปเดต / ปรับปรุงข้อมูล
+upon	prep.	เมื่อ (upon reception = เมื่อได้รับ)
+us|we	pron.	เรา (คณะผู้วิจัย)
+usage	n.	การใช้
+use|used|uses|using	v./n.	ใช้ / การใช้
+user|users	n.	ผู้ใช้		concurrent users = ผู้ใช้งานพร้อมกัน (จำลองด้วย thread)
+usually	adv.	มักจะ
+utilize|utilized|utilizes	v.	ใช้ / นำมาใช้
+uwb	abbr.	UWB — Ultra-Wideband เทคโนโลยีระบุตำแหน่งภายในอาคารที่แม่นยำสูง
+value	n.	ค่า
+variability	n.	ความแปรปรวน
+variable|variables	n.	ตัวแปร
+variety	n.	ความหลากหลาย (a variety of = หลากหลาย)
+various	adj.	หลากหลาย / ต่าง ๆ
+vcpus	abbr.	vCPU — หน่วยประมวลผลเสมือน (บนคลาวด์)
+vector|vectors	n.	เวกเตอร์ (feature vector = ชุดค่าคุณลักษณะที่ป้อนแบบจำลอง)		Support Vector Machine = SVM
+version	n.	เวอร์ชัน / ฉบับ
+very	adv.	มาก
+via	prep.	ผ่าน / โดยทาง
+virtual	adj.	เสมือน (Java Virtual Machine)
+vulnerability	n.	ความเปราะบาง / ความเสี่ยงต่อการได้รับผลกระทบ
+vulnerable	adj.	เปราะบาง / เสี่ยงต่อ
+w	sym.	W — ขนาดหน้าต่างค่าเฉลี่ยเคลื่อนที่ (จำนวนตัวอย่าง) ในงานนี้ W = 20
+w.s	abbr.	W.S. — อักษรย่อชื่อผู้เขียน Watsawee Sansrimahachai
+waist	n.	เอว (ตำแหน่งติดแท็ก)
+walk|walked	v.	เดิน
+walking	n.	การเดิน
+way	n.	วิธี / ทาง
+weakness	n.	ความอ่อนแรง		muscle weakness = กล้ามเนื้ออ่อนแรง
+wear|wore	v.	สวม (อดีต: wore)
+wearable	adj.	แบบสวมใส่ (ติดตัวได้)
+web	n.	เว็บ
+web-based	adj.	บนเว็บ
+weka	name	WEKA — ชุดเครื่องมือ ML โอเพนซอร์สภาษา Java (University of Waikato)
+weight	n.	น้ำหนัก (ตัว) / ค่าถ่วงน้ำหนัก (ใน ML)		minimum leaf instance weight = น้ำหนักขั้นต่ำของตัวอย่างในใบ
+well	adv.	ดี (well suited = เหมาะสมดี) / ด้วย (as well = เช่นกัน)
+when	conj.	เมื่อ
+where|whereas	conj.	ซึ่ง (ณ ที่) / ในขณะที่
+whether	conj.	ว่า ... หรือไม่
+while	conj.	ขณะที่ / ในขณะที่
+wide	adj.	กว้าง
+widely	adv.	อย่างแพร่หลาย
+will|would	v.	จะ
+window	n.	หน้าต่างข้อมูล (ช่วงของข้อมูลที่ตัดมาประมวลผลครั้งละชุด)	หน้าต่าง (บ้าน)	time-based window 3 s / distance-based window 10 m / sliding window
+with	prep.	ด้วย / กับ / โดยมี
+within	prep.	ภายใน
+without	prep.	โดยไม่
+work	n.	งาน (วิจัย)		related work = งานวิจัยที่เกี่ยวข้อง; future work = งานในอนาคต
+writing—original|writing—review|writing	n.	การเขียน (บทบาทผู้เขียน)
+x(n|x(n−k|x	sym.	x(n) — ค่าความเร่งนำเข้า ณ ดัชนีเวลา n (สมการ 6)
+k=0|w−1|k	sym.	ดัชนีผลรวมในสมการ (6): k = 0 ถึง W−1
+xgb|xgboost	abbr.	XGBoost — Extreme Gradient Boosting แบบจำลองบูสติงต้นไม้ (500 ต้น) ได้ AUC 0.93 รองจาก RF
+xml	abbr.	XML — ภาษามาร์กอัปสำหรับรับส่งข้อมูล
+ya	abbr.	YA — ผู้ใหญ่วัยหนุ่มสาวที่สุขภาพดี (Young Adults) 27 คน อายุ < 50		จำแนกได้ง่ายที่สุด (96.05%)
+year|years	n.	ปี
+yielding	v.	ให้ผล
+young	adj.	อายุน้อย / หนุ่มสาว
+# ---------- structure words / headings in caps ----------
+abstract	n.	บทคัดย่อ
+acknowledgement	n.	กิตติกรรมประกาศ
+introduction	n.	บทนำ
+related	adj.	ที่เกี่ยวข้อง
+# ---------- reference / bio / front-matter words ----------
+accepted	v.	ตอบรับตีพิมพ์
+accessed	v.	เข้าถึงเมื่อ
+acceleration-based	adj.	ที่อิงข้อมูลความเร่ง
+administration	n.	การบริหาร (National Institute of Development Administration = NIDA)
+admission	n.	การรับเข้ารักษาตัว
+analyst	n.	นักวิเคราะห์
+annual	adj.	ประจำปี
+appl	abbr.	Appl. = Applications
+april	n.	เมษายน
+article	n.	บทความ
+assessing	v.	การประเมิน
+assistant	adj.	ผู้ช่วย (Assistant Professor = ผู้ช่วยศาสตราจารย์)
+association	n.	สมาคม
+bachelor	n.	ปริญญาตรี
+biology	n.	ชีววิทยา
+biomedical	adj.	ชีวการแพทย์
+chair	n.	เก้าอี้
+chamber	n.	หอการค้า (University of the Thai Chamber of Commerce = มหาวิทยาลัยหอการค้าไทย)
+civil	adj.	โยธา (Civil Engineering = วิศวกรรมโยธา)
+clinics	n.	คลินิก
+co	abbr.	Co. = บริษัท
+commerce	n.	การค้า
+conducting	v.	การดำเนิน (งานวิจัย)
+conference	n.	การประชุมวิชาการ
+connected	adj.	ที่เชื่อมต่อ (อินเทอร์เน็ต)
+currently	adv.	ปัจจุบัน
+cutting-edge	adj.	ล้ำสมัย
+dead	adj.	(dead reckoning = การประมาณตำแหน่งจากการเคลื่อนที่สะสม)
+dec	abbr.	Dec. = ธันวาคม
+degree	n.	ปริญญา
+delivery	n.	การส่งมอบ (บริการ)
+department	n.	ภาควิชา / กรม (Department of Older Persons = กรมกิจการผู้สูงอายุ)
+distributed	adj.	แบบกระจาย (distributed computing = การประมวลผลแบบกระจาย)
+dr	abbr.	Dr. = ดร.
+email	n.	อีเมล
+emphasis	n.	การเน้น
+engineering	n.	วิศวกรรม / วิศวกรรมศาสตร์
+geriatric	adj.	เวชศาสตร์ผู้สูงอายุ
+gerontology	n.	ศาสตร์ผู้สูงอายุ (Gerontology)
+he|his	pron.	เขา / ของเขา
+home	n.	บ้าน
+homepage	n.	หน้าเว็บหลัก
+hospital	n.	โรงพยาบาล
+human	adj.	มนุษย์
+immobility	n.	การไม่เคลื่อนไหว / นิ่งผิดปกติ
+informatics	n.	สารสนเทศศาสตร์
+institute	n.	สถาบัน
+intelligent	adj.	อัจฉริยะ
+interests	n.	ความสนใจ (research interests = ความสนใจด้านวิจัย)
+international	adj.	นานาชาติ
+january	n.	มกราคม
+joining	v.	การเข้าร่วม (งาน)
+journal|journals	n.	วารสาร
+july	n.	กรกฎาคม
+keywords	n.	คำสำคัญ
+lecturer	n.	อาจารย์ (มหาวิทยาลัย)
+letters	n.	(ชื่อวารสาร) Letters
+master	n.	ปริญญาโท (master's degree)
+mathematics	n.	คณิตศาสตร์
+methods	n.	วิธีการ (formal methods = วิธีการเชิงรูปนัย)
+mobile-phone	adj.	โทรศัพท์มือถือ
+multi-mode	adj.	หลายโหมด
+natural	adj.	ตามธรรมชาติ (natural history = การดำเนินโรคตามธรรมชาติ)
+networks	n.	เครือข่าย
+on-wrist	adj.	ที่ข้อมือ
+online	adj.	ออนไลน์
+organization	n.	องค์การ (World Health Organization = องค์การอนามัยโลก)
+passionate	adj.	มุ่งมั่น / หลงใหล
+pedestrian	n.	คนเดินเท้า
+persons	n.	บุคคล (Older Persons = ผู้สูงอายุ)
+ph.d	abbr.	Ph.D. = ปริญญาเอก
+phenotype	n.	ฟีโนไทป์ (ลักษณะที่ปรากฏ) — Fried phenotype คือเกณฑ์ภาวะเปราะบาง 5 ข้อ
+pilot	adj.	นำร่อง
+pp	abbr.	pp. = หน้า
+prefrail	adj.	ก่อนเปราะบาง (ระยะเริ่มต้น)
+privacy	n.	ความเป็นส่วนตัว
+proceedings	n.	เอกสารการประชุมวิชาการ
+professor	n.	ศาสตราจารย์
+quantitative	adj.	เชิงปริมาณ
+quantum	adj.	ควอนตัม
+recognition	n.	การรู้จำ
+reckoning	n.	การคำนวณ/ประมาณ (dead reckoning)
+region	n.	ภูมิภาค
+researcher	n.	นักวิจัย
+revised	v.	แก้ไข (ต้นฉบับ)
+school	n.	คณะ / สำนักวิชา (School of Science and Technology)
+science	n.	วิทยาศาสตร์ / วิทยาการ
+security	n.	ความมั่นคงปลอดภัย
+september	n.	กันยายน
+series	n.	ชุด / ซีรีส์
+situation	n.	สถานการณ์
+smartphones	n.	สมาร์ตโฟน
+solutions	n.	โซลูชัน / ทางแก้
+solve	v.	แก้ (ปัญหา)
+stand	v.	ยืน
+structural	adj.	เชิงโครงสร้าง
+supervision	n.	การกำกับดูแล (อาจารย์ที่ปรึกษา)
+survey	n.	การสำรวจ / บทความปริทัศน์
+symposium	n.	การประชุมสัมมนาวิชาการ
+technological	adj.	ทางเทคโนโลยี
+telemed	abbr.	Telemed. = การแพทย์ทางไกล
+thai	adj.	ไทย
+therapy	n.	การบำบัด
+university	n.	มหาวิทยาลัย
+validity	n.	ความตรง (ความถูกต้องของการวัด)
+vol	abbr.	vol. = เล่มที่
+warning	n.	การเตือน
+wearable-sensor-based	adj.	ที่ใช้เซนเซอร์สวมใส่
+wireless	adj.	ไร้สาย
+world	n.	โลก
+deteriorate	v.	เสื่อมลง / ถดถอย		
+ftss	abbr.	FTSS — การทดสอบลุกนั่ง 5 ครั้ง (Five Times Sit-to-Stand) จับเวลาลุกจากเก้าอี้ 5 ครั้งติดกัน		
+meter|meters	n.	เมตร		
+tb	abbr.	TB — เทราไบต์		
+thailand	name	ประเทศไทย		
+sewio	name	SEWIO — บริษัทผู้ผลิตแพลตฟอร์ม UWB RTLS ที่ใช้ในงานนี้		
+king	name	King Mongkut — พระจอมเกล้า (ในชื่อมหาวิทยาลัย/สถาบันเทคโนโลยีพระจอมเกล้าธนบุรี)		
+mongkut	name	Mongkut — พระจอมเกล้า (ในชื่อสถาบัน)		

@@ -1,0 +1,391 @@
+s0001	head	ECTI Transactions on Computer and Information Technology
+s0002	front	Journal homepage: https://ph01.tci-thaijo.org/index.php/ecticit/
+s0003	front	Published by the ECTI Association, Thailand, ISSN: 2286-9131
+s0004	title	Real-Time Frailty Detection for Elderly Care in Indoor Environments
+s0005	front	Watsawee Sansrimahachai1, Manachai Toahchoodee2 and Ittipong Khemapech3
+s0006	head	ABSTRACT
+s0007	body	The rapid growth of the global older population has become a major public health concern, placing increasing pressure on healthcare systems to address age-related health condition effectively.
+s0008	body	Frailty syndrome is an age-related condition characterized by increased vulnerability due to reduced physiological reserves, leading to impaired gait, balance, and muscle weakness.
+s0009	body	It also causes functional decline, which elevates the risk of falls, disability, hospitalization, and rapid progression to dependency.
+s0010	body	Early identification of frailty is crucial for enabling timely preventive interventions and improving health outcomes and quality of life among elderly individuals.
+s0011	body	To address this challenge, this study presents a machine learning-based frailty detection system that enables continuous and remote monitoring of gait characteristics in indoor environments.
+s0012	body	The proposed system is integrated with an Ultra-Wideband (UWB) indoor positioning system to provide precise localization.
+s0013	body	It employs a wearable UWB tag equipped with a tri-axial accelerometer for data collection.
+s0014	body	Data stream processing techniques are applied to perform real-time gait analysis and frailty detection from acceleration data patterns.
+s0015	body	Experimental results demonstrate that the proposed system is practical for real-world deployment.
+s0016	body	Among the evaluated models, the Random Forest model achieved the best overall predictive performance, with an overall classification accuracy of approximately 87.32% and an average false positive rate of 6.3%.
+s0017	head	1. INTRODUCTION
+s0018	body	An aging society has become an increasingly common concern globally.
+s0019	body	According to the United Nations, several countries are experiencing growth in the number and proportion of older people in their population.
+s0020	body	The global older population, defined as individuals aged 65 and older, is projected to increase significantly from approximately 703 million in 2019 to an estimated 2.1 billion by 2050 [22].
+s0021	body	Aging is becoming a major social problem in Thailand as well.
+s0022	body	According to the latest national statistical report, the proportion of older people in the population continues to increase, while the proportion of young people (those under 15 years of age) has declined significantly.
+s0023	body	Older people accounted for 20.17% of Thailand's total population in 2023.
+s0024	body	It is projected that the proportion of older population will increase to 31.37 percent by 2040, and the country is expected to become a super-aged society within the next 15 years [5].
+s0025	body	This demographic shift presents major challenges for economies, healthcare systems, and social structures.
+s0026	body	Societies must adjust to the changing needs of older people.
+s0027	body	In response to the challenges posed by an aging society, advanced technologies have emerged as important tools for improving the quality of life, promoting independence, and supporting efficient long-term care for older people.
+s0028	body	Older people often experience a variety of medical issues stemming from the decline in health that accompanies aging.
+s0029	body	One of the significant problems is a decline in health and physical function, generally called Frailty syndrome.
+s0030	body	Frailty can be broadly defined as a clinical condition characterized by increased vulnerability due to reduced physiological reserves and function across multiple systems [23].
+s0031	body	Frailty has multiple causes and contributors, either physical or psychological, or both.
+s0032	body	Older people with frailty are typically unable to engage in activities of daily living (ADLs).
+s0033	body	They usually face various health issues including unintentional weight loss, poor gait and balance, loss of muscle mass and strength, and cognitive impairment.
+s0034	body	Furthermore, older people with frailty are at higher risk of adverse health outcomes, such as falls, disability, and hospitalization.
+s0035	body	To effectively reduce, prevent, or even reverse decline associated with frailty, early identification of frailty in older people is crucial.
+s0036	body	Early identification of frailty enables medical staffs to implement timely preventive interventions that can improve physical function, enhance quality of life, and prevent further functional decline.
+s0037	body	Early monitoring of older people, particularly in indoor environments is important to prevent falls and injuries.
+s0038	body	This enables early diagnosis and targeted interventions such as personalized exercise programs and nutritional support, which can significantly reduce the risk of adverse outcomes, including hospitalization and disability.
+s0039	body	To address the problem, particularly the need for early detection of frailty, we developed a machine learning-based frailty detection system that can remotely analyse gait characteristics and enables the timely detection of frailty among older people in indoor environments.
+s0040	body	The system is designed as a gait analysis tool that can continuously monitor gait characteristics, such as gait speed and step regularity, based on acceleration data patterns.
+s0041	body	In our system, an Ultra-Wideband (UWB) positioning system is used to enable highly precise and accurate indoor positioning and tracking of elderly individuals.
+s0042	body	A set of UWB anchors is installed above the area to create the location infrastructure.
+s0043	body	A UWB tag equipped with a tri-axial accelerometer must be securely attached to the older person using an elastic waist belt.
+s0044	body	The UWB tag continuously submits sensor measurements, consisting of acceleration and location data, to our frailty detection system for processing.
+s0045	body	Our system utilizes stream mining techniques for gait assessment.
+s0046	body	It executes a machine learning model for gait analysis over fast, high-volume streams of sensor measurements.
+s0047	body	Instead of storing sensor measurements on arrival, the data are processed dynamically and continuously without requiring persistent storage.
+s0048	body	By employing a data stream mining approach, low-latency frailty detection can be achieved.
+s0049	body	This study makes four major contributions to the state of the art.
+s0050	body	First, it proposes a frailty detection method that enables real-time frailty detection through gait analysis.
+s0051	body	Second, the study presents an architecture for real-time frailty detection systems in indoor environments, providing a technical framework for developing practical frailty detection systems.
+s0052	body	Third, the study provides a comparative performance evaluation of machine learning models for frailty classification.
+s0053	body	Based on the experimental results, the Random Forest algorithm was selected to develop the final machine learning-based frailty detection model because it demonstrated superior classification performance.
+s0054	body	Fourth, the study evaluates the performance characteristics of the proposed frailty detection system.
+s0055	body	Under the specified testing environment, the system supported up to 1,000 concurrent users while maintaining an average response time of approximately 3 milliseconds and a communication reliability of at least 99%.
+s0056	body	The rest of this paper is organized as follows.
+s0057	body	Section 2 reviews previous research on frailty detection systems.
+s0058	body	Section 3 introduces an architecture for real-time frailty detection systems.
+s0059	body	Section 4 presents our frailty detection approach in detail, including data collection, data preprocessing, and a frailty detection algorithm.
+s0060	body	Section 5 presents the implementation of a prototype for a real-time frailty detection system.
+s0061	body	Section 6 demonstrates the experimental evaluation in terms of frailty detection accuracy.
+s0062	body	Section 7 evaluates the system’s real-time stream processing performance in terms of throughput and response time under increasing numbers of concurrent users.
+s0063	body	Finally, Section 8 presents conclusions.
+s0064	head	2. RELATED WORK
+s0065	body	Recent advances in ubiquitous computing have enabled the development of assistive technologies that support activities of daily living, reduce safety and health risks, and preserve physical function among older people [10,11,15,16].
+s0066	body	Frailty detection has emerged as a critical research area in this context.
+s0067	body	Frailty is commonly defined as a clinical syndrome characterized by a decline in physiological reserves across multiple systems, resulting in increased vulnerability to stressors and a higher risk of adverse health outcomes [7].
+s0068	body	Given the importance of early frailty detection, many studies have investigated a variety of approaches and techniques for frailty assessment [6].
+s0069	body	Conventional mobility tests that assess muscle strength and postural balance in older people are among the earliest approaches to frailty detection.
+s0070	body	Millor et al. [12] proposed a system for identifying elderly individuals at risk of frailty using the sit-to-stand (SiSt) test.
+s0071	body	Multiple inertial sensors were attached to individuals’ bodies to capture parameters, such as movement duration and body orientation.
+s0072	body	Building upon this work, Panhwarr et al. [13] introduced a frailty assessment method based on kinematic parameters extracted from SiSt movements performed during daily living activities (ADLs).
+s0073	body	Greene et al. [8] proposed a comprehensive frailty assessment platform that integrated data collected from three mobility tests: Timed Up and Go (TUG), quiet standing balance, and the Five Times Sit-to-Stand (FTSS) test.
+s0074	body	Sensor-derived features were used to train a Support Vector Machine (SVM) classifier for frailty classification.
+s0075	body	Experimental results showed that combining raw data from multiple mobility tests improved frailty detection performance.
+s0076	body	Caliskanelli et al. [2] approached frailty detection from a perspective distinct from earlier studies.
+s0077	body	Instead of collecting data during mobility tests, the study extracted data from detected joint and skeletal positions.
+s0078	body	A Kinect sensor was used to perform non-intrusive gait analysis for frailty assessment.
+s0079	body	Although no concrete result was reported, the authors suggested that non-intrusive sensing technologies could provide an efficient and practical solution for frailty detection.
+s0080	body	Charlon et al. [3] proposed a frailty monitoring system based on sensor-embedded shoe insoles.
+s0081	body	The smart insoles were capable of measuring body weight and automatically classifying physical activities, with the potential to integrate additional sensors for continuous monitoring of frailty-related factors including balance, weight changes, and gait impairment.
+s0082	body	Abbas and Jeann`es [1] developed a machine-learning–based frailty detection system using wearable gait analysis.
+s0083	body	Accelerometers were placed on elderly participants at two body locations - waist and necklace - and Support Vector Machines (SVM) were trained using five gait-related features, including step rate and gait dynamism.
+s0084	body	The proposed system achieved an overall accuracy of approximately 88.5% for frailty classification.
+s0085	body	The study by Tegou et al. [19] proposed an indoor monitoring system for frailty assessment.
+s0086	body	The system employed a low-cost Bluetooth-based indoor localization infrastructure to enable room-level mobility monitoring.
+s0087	body	Ten mobility-related features were extracted, including the number of room transitions and the proportion of fast and slow transitions.
+s0088	body	Five supervised machine learning models were evaluated, with the Random Forest (RF) model yielding the best performance.
+s0089	body	The RF classifier achieved an accuracy of 82.33% in frailty classification.
+s0090	body	Kaur et al. [9] investigated the use of a logistic regression model to predict sarcopenia-related frailty.
+s0091	body	The proposed model analyzes demographic information, physical-related performance measures, and healthrelated variables to estimate the likelihood of sarcopenia frailty.
+s0092	body	Unlike many studies, this work utilizes non-sensor-derived data obtained from conventional assessments and clinical evaluations, making the approach more accessible and easier to implement in routine healthcare settings.
+s0093	body	Chou et al. [4] proposed a machine learning-based case definition for early frailty detection.
+s0094	body	The study utilized Electronic Medical Record data and trained four different supervised models.
+s0095	body	Among the evaluated models, the SVM achieved the best predictive performance, with an accuracy of 73.15%.
+s0096	body	However, the study has some limitations, particularly the use of an imbalanced dataset for evaluation.
+s0097	body	The system presented in this paper aims to improve on the state of the art in several respects.
+s0098	body	It addresses the problem of frailty detection in indoor environments similar to [19].
+s0099	body	It utilizes wearable sensors following approaches in [1,8,12,13] to capture data for extracting gait characteristics.
+s0100	body	To this end, stream-processing techniques are integrated with a machine-learning algorithm to enable frailty classification over continuous data streams.
+s0101	body	Furthermore, this work extends the studies of Abbas and Jeann`es [1] and Chou et al. [4] by introducing a Random Forest-based frailty detection model as the final selected solution.
+s0102	body	Unlike prior approaches that require multiple sensors mounted at various body positions, the proposed system relies on a single wearable device attached at the waist.
+s0103	body	This design reduces the intrusiveness of the system, improves user comfort and engagement, and maintains high accuracy in frailty detection, as recommended by previous studies on monitoring systems for older people [20,21].
+s0104	body	In addition, unlike many existing studies that focus solely on wearable sensor data, the proposed system integrates with an Ultra-Wideband (UWB) positioning system to provide precise real-time indoor localization.
+s0105	body	Integrating UWB positioning information with acceleration data enables context-aware frailty monitoring by combining gait characteristics with spatial movement patterns in indoor environments.
+s0106	body	This enables the system to analyze gait-related patterns and monitor mobility patterns and location-based behavioral changes that may indicate frailty.
+s0107	head	3. SYSTEM ARCHITECTURE
+s0108	body	To address frailty detection in indoor environments, we have specified an architecture for real-time indoor frailty detection systems.
+s0109	body	In this study, a frailty detection system is defined as a computerbased system that uses sensor data to monitor the physical activities of older people and assess frailty in real time.
+s0110	body	Such a system implements the architecture for real-time indoor frailty detection.
+s0111	body	The architecture allows us to describe the structure of the frailty detection system, its software components, and the interactions between components.
+s0112	body	The system architecture is presented in Fig.1.
+s0113	body	We first present the hardware infrastructure on which the architecture relies.
+s0114	body	In this system, an indoor positioning system based on Ultra-Wideband (UWB) technology is employed as the underlying infrastructure for real-time localization.
+s0115	body	Two types of electronic sensing devices are utilized: signal transmitters, referred to as tags, and signal receivers, referred to as anchors.
+s0116	body	UWB anchors are stationary devices that are typically installed at predefined locations.
+s0117	body	They serve as reference points for the system by receiving signals transmitted by the tags.
+s0118	body	In contrast, UWB tags serve as mobile components attached to objects or individuals, such as older people, and can move freely within the designated tracking area.
+s0119	body	The operation of the UWB indoor positioning system relies on communication between a tag and multiple anchors.
+s0120	body	During system operation, a UWB tag periodically emits UWB signals, which are captured by a set of anchors deployed within the predefined area of interest.
+s0121	body	The anchors then record the Time Difference of Arrival (TDoA) of the signals received from the tag.
+s0122	body	Finally, a backend server, known as the Real-Time Location Server (RTLS), uses this timing information to determine the precise location of the tag.
+s0123	body	Examples of UWB sensing devices used in our system architecture are illustrated in Fig.2.
+s0124	body	We now describe the software components of the system architecture.
+s0125	body	In this architecture, a message-oriented middleware (MOM) plays a central role.
+s0126	body	It provides an infrastructure for transmitting sensor data streams between a local server at the elderly care center, a cloud-based processing server, and a client application.
+s0127	body	To ensure personal data protection during message transmission via the MOM, the MQTT protocol was secured using TLS/SSL encryption and authenticated communication mechanisms.
+s0128	body	Two different groups of users are involved: 1) older people who stay at an elderly care center and perform typical activities of daily living and 2) medical staff or caregivers who provide care and medical advice for older people.
+s0129	body	Note that older people are required to wear a UWB tag at all times.
+s0130	body	It is utilized as a data collection device for real-time tracking of indoor position, gait characteristics, and activities of older adults.
+s0131	body	To monitor the gait characteristics of older people, a UWB tag transmits sensor measurements, including acceleration data, to a set of interconnected anchors by embedding the data in standard UWB communication packets.
+s0132	body	The anchors then record TDoA measurements and relay the UWB communication packets to a local server running the Real-Time Location Server (RTLS) software for location tracking.
+s0133	body	The RTLS server acts as a mediator, facilitating communication between UWB tags and software services running on the local server.
+s0134	body	It collects sensor data and transforms them into stream events specifically designed for gait analysis.
+s0135	body	After that, the stream events are forwarded to the Pattern Analyzer Service (PAS), responsible for performing real-time gait analysis.
+s0136	body	PAS is executed dynamically over stream events.
+s0137	body	If frailty is detected, a notification event is immediately created and sent to the client application via the MOM.
+s0138	body	Furthermore, medical staff can submit queries through web services to retrieve information about their older patients, such as gait parameters and location history, from the event repository.
+s0139	head	4. FRAILTY DETECTION METHOD
+s0140	head	4.1 Data collection
+s0141	body	Our data collection process, along with the classification features extracted from acceleration data recorded during elderly physical activities, is described as follows.
+s0142	body	These extracted features are used by our machine learning-based algorithm to develop a predictive model for detecting frailty in older people based on their gait patterns.
+s0143	body	The data collection was conducted with 74 elderly participants aged between 61 and 82 years (mean age: 72 years) and 27 young staff members aged below 50 years (mean age: 41 years) from the senior club of the public health service center 56, Thap-Charoen, Bangkok.
+s0144	body	The participants were divided into three groups: 27 healthy young adults (YA), 42 healthy older adults (HOA), and 32 older adults with mobility problems (OAM).
+s0145	body	The OAM group comprises older people with physical frailty resulting from sarcopenia, characterized by slowness and reduced muscle mass, while retaining the ability to move independently.
+s0146	body	During our data collection experiment, each participant wore a UWB tag attached to the waist using an elastic waist belt.
+s0147	body	They were then instructed to walk for approximately 5 minutes within an area equipped with UWB anchors.
+s0148	body	Throughout the walking trial, raw data were collected from the embedded accelerometer at a sampling frequency of 10 Hz using a lightweight application service running on a local server, PAS.
+s0149	body	The collected acceleration data were subsequently processed to extract statistical features that characterize gait patterns for use in machine learning model development.
+s0150	body	Table 1 summarizes the features extracted from the raw data.
+s0151	body	Note that the total number of extracted features was 17, of which the first 12 were used for activity classification, while the remaining features were gait-related features used for frailty detection.
+s0152	body	The activity classification features were extracted using a time-based window of 3 sec, whereas the gait-related features were computed using a distance-based window of 10 meters.
+s0153	head	4.2 Data preprocessing
+s0154	body	Raw acceleration data collected from wearable sensors are inherently noisy due to hardware limitations, electrical interference, sensor drift, and motion-induced artifacts.
+s0155	body	Without appropriate preprocessing, these distortions may propagate to the feature extraction and learning stages, leading to reduced classification performance.
+s0156	body	To mitigate these effects, a two-phase data preprocessing procedure was employed.
+s0157	body	In the first phase, a mean average filter was applied to smooth the three-axis acceleration data to reduce high-frequency noise while preserving the overall motion trend.
+s0158	body	The filter operates by replacing each acceleration sample with the average of its neighboring samples within a sliding window, thereby reducing short-term fluctuations caused by sensor noise and minor motion artifacts.
+s0159	body	In the second phase, the data are further processed using a Moving Average Threshold (MAT) technique for step detection.
+s0160	body	In this context, a moving average is computed for each sliding window.
+s0161	body	The resulting moving average value is then used as an adaptive threshold for step detection.
+s0162	body	A step event is detected when the acceleration signal exceeds this threshold.
+s0163	body	The MAT can be described as follows:
+s0164	body	In this formulation, MA(n) denotes the moving average value at time index n, while x(n) represents the input acceleration value at time index n.
+s0165	body	The parameter W represents the moving average window size, defined as the number of consecutive acceleration samples included in the averaging process.
+s0166	body	In this study, W is set to 20 by default.
+s0167	head	4.3 Frailty detection algorithm
+s0168	body	We now explain our real-time frailty detection algorithm.
+s0169	body	Our idea is grounded in a preventive medicine approach that emphasizes helping older adults mitigate potential health problems by promoting healthy behaviors and early disease screening, rather than focusing on treatment after conditions have already developed.
+s0170	body	Previous studies on frailty have identified sarcopenia as an important indicator of frailty because it can impair mobility, balance, and physical independence.
+s0171	body	Frailty is basically a state of reduced physiological reserve, and muscle strength is one of the body’s key reserves; when muscles deteriorate, older adults become more vulnerable to falls, slower recovery, hospitalization, and reduced quality of life.
+s0172	body	Therefore, this study focuses on frailty-related health outcomes associated with sarcopenia.
+s0173	body	Gait analysis is a powerful way to identify sarcopenia, because muscle weakness alters how older adults walk even before severe symptoms appear.
+s0174	body	Sarcopenic individuals typically show slower gait speed, shorter step length, longer double-support time, reduced push-off power, and decreased variability control.
+s0175	body	Early detection of such gait abnormalities using wearable sensors provides an objective approach for screening for sarcopenia and frailty.
+s0176	body	Early identification is clinically important because targeted interventions, such as resistance training, protein supplementation, and balance exercises, can significantly improve muscle function and slow the progression of frailty.
+s0177	body	Our frailty detection algorithm builds on this concept by analyzing gait patterns using acceleration data collected while older adults walk.
+s0178	body	It employs data stream processing techniques that enable machine learning models to operate in real time.
+s0179	body	The approach leverages a stream processing engine with stateful computation components to support a continuous stream data pipeline.
+s0180	body	Through this stream processing framework, the algorithm can react to incoming acceleration data events as they occur, achieving low-latency responses.
+s0181	body	The pseudocode of our proposed real-time frailty detection algorithm is presented in Fig. 3.
+s0182	body	As illustrated in Fig. 3 our real-time frailty detection algorithm can be divided into three main phases, including the initialization phase, the data preparation phase - where gait-related features used for frailty classification are extracted - and the inference phase - where the trained frailty detection model applies the previously learned knowledge to make real-time predictions on new, unseen acceleration data.
+s0183	body	In the first phase, the key components for frailty detection - namely, the tumbling distance window (dWin) and the machine learning-based frailty detection model (FDmodel) - are initialized.
+s0184	body	The purpose of this phase is to prepare these components for use in subsequent phases.
+s0185	body	Specifically, the model is trained iteratively on the training dataset, allowing it to adjust its parameters to recognize acceleration patterns accurately.
+s0186	body	In the second phase, input stream events, each consisting of a set of statistical features extracted from raw acceleration data, are collected.
+s0187	body	The input stream events are then forwarded to the frailty detection function (frailtyDetection) through the inbound queue.
+s0188	body	These events are first analyzed to determine whether the current physical activity of the older person is walking.
+s0189	body	Next, data preprocessing is performed on the acceleration data using the Moving Average Threshold (MAT) method (movingAverageFilter).
+s0190	body	After that, the number of steps is determined based on the adaptive moving average threshold.
+s0191	body	Using the number of steps together with time information, statistical data about gait characteristics can be calculated.
+s0192	body	Next, the tumbling distance window (dWin) is used to determine whether the accumulated walking distance is sufficient for feature extraction and gait assessment.
+s0193	body	The distance threshold we used in this calculation is 10 meters.
+s0194	body	This distance is commonly used to assess the walking speed of older people in the 10-Meter Walk Test (10MWT) [14].
+s0195	body	Once the tumbling distance window generates an output, indicating that the older person has covered 10 meters, gait features are calculated to form a feature vector, including step length, step frequency, gait speed, root mean square (RMS) acceleration, and step regularity.
+s0196	body	Then, a machine-learning based classification model is utilized.
+s0197	body	The model takes the feature vector derived from the previous step as its input.
+s0198	body	It then performs classification to obtain a classification result.
+s0199	body	Finally, if frailty is detected, a notification message is generated and sent to the client application via a message topic within the MOM.
+s0200	body	The details of our implementation will be discussed later in the prototype implementation section.
+s0201	head	5. PROTOTYPE IMPLEMENTATION
+s0202	body	The web-based client application, InPoSEC, is one of the key components of the proposed real-time frailty detection system.
+s0203	body	It provides a web-based user interface that enables medical staff and caregivers to remotely monitor frailty in older people, track their indoor locations in real time, and access physical activity statistics.
+s0204	body	One of the primary requirements of the system is the ability to operate on both general-purpose computers and a wide range of mobile devices via the Internet.
+s0205	body	This requirement is addressed through a responsive user interface that adapts to various screen sizes.
+s0206	body	Furthermore, because each caregiver is responsible for monitoring multiple older people simultaneously, the collected information must be presented in a clear and efficient manner.
+s0207	body	This requirement is addressed using Asynchronous JavaScript and XML (AJAX) in combination with RESTful web services and Web- Socket technology.
+s0208	body	In addition, the client application provides an activity log feature that stores detailed physical activity data performed by elderly users in a secure database.
+s0209	body	These data, together with the measured gait characteristics, can be used for further assessment of frailty.
+s0210	body	The main features of the client application are summarized as follows:
+s0211	body	• Frailty monitoring and detection: continuously monitors physical activities and detects signs of frailty while older people are walking in real time.
+s0212	body	An instant notification message is generated and sent to medical staff when frailty is detected.
+s0213	body	• Indoor location tracking: precisely determines the current indoor location of older people and updates their locations on a map in real time.
+s0214	body	• Activity log: records and displays historical data on the physical activities performed by older people, such as walking, standing, sitting and lying.
+s0215	body	• Personal information: provides access to older people’s health, medication, and contact information to support medical staff in providing appropriate care and treatment for frailty.
+s0216	body	Furthermore, the web-based client application provides additional features, including caregiver alerts, geo-fencing, and support for monitoring multiple elderly patients simultaneously.
+s0217	body	Example screenshots of the web-based client application (InPoSEC) are shown in Figure 4.
+s0218	body	Figure 4(a) presents a screenshot of the indoor location tracking function allows caregivers to remotely monitor the locations of older people in real time.
+s0219	body	Figure 4(b) shows a screenshot of the frailty detection function, where medical staff or caregivers are notified and can query detailed information about the older person’s condition when frailty is detected.
+s0220	body	Figure 4(c) illustrates a screenshot of the geo-fencing function, which enables caregivers to receive notifications when an elderly individual enters a predefined dangerous area.
+s0221	body	Finally, Figure 4(d) displays a screenshot of the notifications received by caregivers via LINE messages.
+s0222	head	6. EVALUATION OF MACHINE-LEARNING BASED FRAILTY DETECTION MODELS
+s0223	body	The primary objective of this evaluation is to assess the classification accuracy of the proposed machine learning-based models for real-time frailty identification and to compare their performance.
+s0224	body	The classification models were developed using the WEKA machine learning toolkit, an open-source machine learning framework implemented in Java.
+s0225	body	WEKA was selected because it enables the development of a self-contained classification model that can be deployed and executed.
+s0226	body	In addition, WEKA facilitates systematic experimentation with multiple machine learning algorithms using statistical features extracted from acceleration data as the training dataset, enabling the selection of a model that meets the system requirements.
+s0227	body	In our experimental evaluation, five algorithms - the Decision Tree (DT), Support Vector Machine (SVM), Feedforward Neural Network (Multi-layer Perceptron, MLP), Random Forest (RF), and Extreme Gradient Boosting (XGBoost) - were selected to develop the proposed machine learning models.
+s0228	body	These algorithms were chosen because they represent fundamentally different learning paradigms, enabling a comprehensive and balanced performance evaluation.
+s0229	body	Each algorithm offers distinct advantages in interpretability, generalization capability, and nonlinear pattern modeling, which are important for handling complex sensor-based data.
+s0230	body	To improve model performance and enhance each algorithm for the frailty classification task, hyperparameter tuning was performed for all proposed machine learning models.
+s0231	body	This tuning process aimed to identify some appropriate parameter configurations that optimize predictive performance while maintaining a fair and stable comparison among models.
+s0232	body	The hyperparameters used in this experimental evaluation are described as follows: The decision tree model was implemented using the C4.5 algorithm (J48) with a confidence factor of 0.25 for pruning, a minimum of two instances per leaf, and reduced-error pruning disabled.
+s0233	body	The SVM model was implemented using C-Support Vector Classification (C-SVC) with a Radial Basis Function (RBF) kernel, a gamma value of 0.1, and a complexity parameter (C) of 10.
+s0234	body	The MLP model was configured with two hidden layers containing 12 and 6 nodes, respectively, with the layer sizes determined based on the number of input attributes.
+s0235	body	The learning rate was set to 0.3 together with a momentum of 0.2.
+s0236	body	The Random Forest model was configured with 100 decision trees to improve classification robustness and reduce overfitting.
+s0237	body	The model employed automatic random feature selection at each split with a minimum leaf instance weight of 1.0.
+s0238	body	The XGBoost model was configured with 500 boosting trees.
+s0239	body	The learning rate was set to 0.03, and the maximum tree depth was limited to 3 to improve generalization performance.
+s0240	body	For the experimental setup, as described earlier, the participants were categorized into three groups: young adults (YA), healthy older adults (HOA), and older adults with mobility problems (OAM), the latter representing physically frail elderly individuals primarily affected by sarcopenia.
+s0241	body	Four Ultra- Wideband (UWB) anchors were installed in the main building of the public health service center 56, our research partner, to establish an indoor location tracking infrastructure.
+s0242	body	During the experiment, each participant wore a UWB tag securely attached to the waist using an elastic belt while walking.
+s0243	body	All participants walked within the area covered by the installed UWB anchors, with each walking session lasting five minutes.
+s0244	body	The UWB tag captured raw acceleration data and transmitted it to a local server for processing.
+s0245	body	Upon reception, the raw sensor data were dynamically transformed into instances (feature vectors) by extracting gait-related features and assigning corresponding class labels.
+s0246	body	These instances were then used as a training dataset to build the classification model, which was subsequently deployed as a microservice for frailty detection.
+s0247	body	The experiment setup at the public health service center 56 is illustrated in Figure 5.
+s0248	body	Our machine learning-based frailty detection model was evaluated for its classification accuracy in identifying participant groups based on gait characteristics (extracted gait-related features).
+s0249	body	The dataset used in this experiment consisted of 1,420 instances, including 456, 476, and 488 instances from the YA, HOA, and OAM groups, respectively.
+s0250	body	Model performance was assessed using 10-fold crossvalidation, which was selected to ensure a reliable and unbiased estimation of generalization performance while making efficient use of the available data.
+s0251	body	The performance of the proposed frailty classification model is illustrated in Figure 6.
+s0252	body	As illustrated in Figure 6(a), among the five evaluated algorithms, the Random Forest (RF) model achieved the highest average accuracy for frailty classification, with an overall accuracy of 87.32%.
+s0253	body	When analyzed by participant group, the model achieved its highest classification accuracy for the YA group, at 96.05%.
+s0254	body	This was followed by the OAM and HOA groups, which achieved accuracies of 85.09% and 81.35%, respectively.
+s0255	body	However, the confusion matrices presented in Figures 6(b)–6(f) indicate considerable misclassification between the healthy older adult (HOA) and older adults with mobility problems (OAM) groups across all five models.
+s0256	body	This may be attributed to the similarity in gait patterns among elderly individuals.
+s0257	body	Among the five models, the Random Forest model demonstrates the best classification performance, with a misclassification rate of less than 10%.
+s0258	body	In contrast, the other four models exhibit misclassification rates exceeding 10%.
+s0259	body	In particular, the MLP and SVM models exhibited relatively high error rates, misclassifying more than 20% of OAM instances as HOA, at 20.38% and 21.64%, respectively.
+s0260	body	Moreover, when comparing the five proposed frailty detection models across multiple evaluation metrics, the Random Forest model achieved the best overall classification performance, obtaining the highest Recall and F1-score, as shown in Figure 7.
+s0261	body	These results indicate that the model was highly effective in correctly identifying positive frailty cases while maintaining a good balance between sensitivity and precision.
+s0262	body	The Random Forest model also produced the lowest false positive rate (6.3%), demonstrating superior robustness and reliability for frailty classification.
+s0263	body	The other tree-based models, including XGBoost and Decision Tree, also achieved relatively strong performance compared to MLP and SVM models.
+s0264	body	This may be attributed to the low-dimensional gait-related features used in this study, which likely exhibit threshold-like and moderately nonlinear relationships that are naturally well suited to tree-based learning approaches.
+s0265	body	Furthermore, the Receiver Operating Characteristic (ROC) curves presented in Figure 8 provide further evidence of the superior classification performance of the Random Forest (RF) model compared with the other proposed models.
+s0266	body	Based on the ROC, the RF model showed the highest classification performance, with an Area Under the ROC Curve (AUC) of 0.95, outperforming the DT (AUC = 0.85), MLP (AUC = 0.86), SVM (AUC = 0.81), and XGB (AUC = 0.93) models.
+s0267	body	In addition, the AUC value exceeding 0.9 indicates that the Random Forest model demonstrates excellent discriminative performance in detecting frailty based on gait characteristics.
+s0268	body	Following comparative experimental evaluation, the Random Forest algorithm was selected to construct the final frailty detection model.
+s0269	body	The results suggest that the Random Forest model provided the most balanced and reliable performance for real-time frailty detection, achieving high sensitivity and stable classification performance while minimizing false positives.
+s0270	body	Another important observation is that tree-based ensemble models, particularly the Random Forest and XGBoost, consistently outperformed individual learning approaches such as DT, SVM, and MLP across all evaluation metrics.
+s0271	body	This may be because ensemble learning techniques combine predictions from multiple trees, enabling them to capture nonlinear relationships and threshold-like patterns commonly found in gait-related features in this study.
+s0272	head	7. EVALUATION OF REAL-TIME STREAM PROCESSING PERFORMANCE
+s0273	body	This section discusses the evaluation of the system’s real-time stream processing performance.
+s0274	body	We primarily focused on measuring the message transmission and reception between the Message-Oriented Middleware (MOM), which serves as the central communication component of the proposed system architecture.
+s0275	body	The performance evaluation was conducted using JMeter, an open-source software tool widely used for load and performance testing.
+s0276	body	The details of the testing environment and configuration are described as follows.
+s0277	body	The performance testing was conducted using JMeter version 5.4.1.
+s0278	body	JMeter was configured to send and receive messages with the MOM and to generate multiple threads to simulate increasing numbers of concurrent users.
+s0279	body	JMeter was run on a personal computer equipped with an Intel Core i5 3.2 GHz processor (4 cores, 4 threads, 6 MB cache), 16 GB of RAM, 1 TB of HDD storage.
+s0280	body	For the server-side environment, the MOM software utilized was Apache ActiveMQ version 5.15.10 running on Java Virtual Machine (JVM) version 8.
+s0281	body	The server machine was configured with 4 vCPUs, 14 GiB of RAM, 30 GiB of SSD storage, and ran Ubuntu 18.04.5 as its operating system.
+s0282	body	In the experiment, the Publish/Subscribe model was adopted as the communication model, with a message topic serving as the communication channel for data exchange.
+s0283	body	The messages used during testing were actual data samples collected at the public health service center 56.
+s0284	body	Each message had a size of 610 bytes and was transmitted as a TextMessage.
+s0285	body	The messages were periodically transmitted every 3 seconds.
+s0286	body	A single producer thread, representing one simulated user, was configured to send 1,000 messages to the MOM running on the server machine.
+s0287	body	For each testing round, the number of simulated users was increased by 200, from 200 to 2,000 users.
+s0288	body	Furthermore, all producer threads were configured to start simultaneously without any startup delay.
+s0289	body	The performance evaluation results of the proposed system are illustrated in Figure 9.
+s0290	body	As displayed in Figure 9(a), the performance evaluation began with 200 concurrent users.
+s0291	body	Under this configuration, the system transmitted 200,000 messages and successfully received all of them.
+s0292	body	Subsequently, the number of users was increased by 200 per testing round.
+s0293	body	The experimental results showed a consistent trend, with the system successfully handling all transmitted and received messages without errors.
+s0294	body	However, when the number of concurrent users reached 1,000 users, a total of 1,000,000 messages were submitted for processing.
+s0295	body	Under this condition, the system successfully delivered and received 999,000 messages, resulting in a communication error rate of about 0.1%.
+s0296	body	This indicates that the system reached its maximum throughput at 1,000 concurrent users, as shown in Figure 9(b).
+s0297	body	Furthermore, when the number of concurrent users increased beyond 1,000 to 1,200, 1,400, and 2,000, the error rate increased progressively.
+s0298	body	The observed error rates were approximately 16%, 28%, and 50% of the total submitted messages, respectively.
+s0299	body	These communication failures are consistent with the same limitation observed in the 1,000-user scenario, where the system had already reached its maximum throughput capacity and could no longer efficiently handle additional processing load.
+s0300	body	As shown in Figures 9(c) and 9(d), at 1,000 concurrent users, the system could process incoming messages at an approximate throughput of 332 messages per second.
+s0301	body	The average system response time was about 3 milliseconds, while the error rate remained very low at 0.1%.
+s0302	head	8. CONCLUSION
+s0303	body	In this paper, we propose an innovative frailty detection system that dynamically analyzes gait characteristics and detects frailty in older people in real time.
+s0304	body	We present the system architecture for real-time frailty detection, which serves as a technical blueprint for developing practical monitoring systems for elderly care.
+s0305	body	The technical aspects of constructing an indoor positioning infrastructure for elderly care are also described.
+s0306	body	To explain the operation of the proposed system, particularly the construction of the machine learning–based classification model for frailty detection, we describe the data collection process, the classification features extracted from acceleration data, the data preprocessing procedure, and the algorithm for real-time frailty detection.
+s0307	body	These features are then used as inputs to selected machine learning algorithms to develop classification models for accurately identifying frailty in older people.
+s0308	body	To evaluate the proposed frailty detection models, five machine learning-based algorithms are employed.
+s0309	body	Experimental results demonstrate that the proposed system can be effectively deployed in real-world environments, achieving an average system response time of approximately 3 milliseconds while maintaining a communication reliability rate of at least 99%.
+s0310	body	Furthermore, the comparative performance analysis revealed that the Random Forest model achieved the best overall classification performance, with an overall accuracy of 87.32% and an average false positive rate of 6.3%.
+s0311	body	Based on these results, the Random Forest algorithm was selected to construct the final frailty classification model for the proposed real-time frailty detection system.
+s0312	body	For future work, the proposed system will further integrate Ultra-Wideband (UWB) indoor positioning information to enhance frailty assessment by incorporating spatial and mobility-related information.
+s0313	body	Specifically, positioning information obtained from the UWB infrastructure will be integrated with acceleration data to enable more comprehensive analysis of gait patterns, mobility behaviors, and location-based behavioral changes in indoor environments.
+s0314	body	By integrating spatial movement information with sensor measurements, the system is expected to provide more comprehensive and context-aware frailty detection, thereby improving the accuracy and reliability of real-time elderly monitoring applications.
+s0315	head	ACKNOWLEDGEMENT
+s0316	body	The authors would like to thank the staff and older people of the senior club of the public health service center 56, Thap-Charoen, for their participation and great support of our data collection and experimental evaluation.
+s0317	head	AI USAGE STATEMENT
+s0318	body	During the preparation of this manuscript, the authors used ChatGPT and Gemini to assist with language refinement, grammar checking, and improving sentence conciseness.
+s0319	body	Following the use of these tools, the authors carefully reviewed and edited the content and take full responsibility for the content of this publication.
+s0320	head	AUTHOR CONTRIBUTIONS
+s0321	body	Conceptualization, W.S., M.T., and I.K.; methodology, W.S.; formal analysis, W.S.; investigation, W.S.; writing—original draft preparation, W.S.; writing—review and editing, W.S., M.T., and I.K. All authors have read and agreed to the published version of the manuscript.
+s0322	head	References
+s0323	front	Article information:
+s0324	front	Keywords: Frailty Detection, Gait Analysis, Machine Learning, Indoor Environments, Ultra-Wideband
+s0325	head	Article history:
+s0326	front	Received: January 21, 2026
+s0327	front	Revised: April 22, 2026
+s0328	front	Accepted: July 23, 2026
+s0329	front	Published: September 12, 2026
+s0330	front	(Online)
+s0331	front	DOI: 10.37936/ecti-cit.2026204.265817
+s0332	foot	1,2,3The authors are with the Department of Computer Science, School of Science and Technology, University of the Thai Chamber of Commerce, Bangkok, Thailand, Email: watsawee_san@utcc.ac.th, manachai_toa@utcc.ac.th and ittipong_khe@utcc.ac.th
+s0333	head	Fig.1:
+s0334	cap	The system architecture for a frailty detection system based on Ultra-Wideband (UWB) positioning technology.
+s0335	head	Fig.2:
+s0336	cap	UWB sensing devices used in the architecture for indoor frailty detection systems: (a) UWB tags, (b) UWB anchors and (c) Communication between a UWB tag and a set of UWB anchors (SEWIO UWB RTLS Platform [17]).
+s0337	head	Table 1:
+s0338	cap	List of the classification features extracted and summarized from the raw acceleration data.
+s0339	head	Fig.3:
+s0340	cap	Real-Time Frailty Detection Algorithm.
+s0341	head	Fig.4:
+s0342	cap	Example screenshots of the web-based client application for frailty detection: (a) Indoor location tracking function, (b) Frailty monitoring and detection function, (c) Geo-fencing function, (d) Caregiver alert function.
+s0343	head	Fig.5:
+s0344	cap	Data collection and experimental evaluation at the public health service center 56, Thap-Charoen, Bangkok.
+s0345	head	Fig.6:
+s0346	cap	Performance of the proposed frailty detection models (a) Comparison of the classification accuracies among frailty detection models, (b)-(f) The confusion matrix for the decision tree (DT), the Support Vector Machine (SVM), the feedforward neural network (MLP), the Random Forest (RF) and the XGBoost (XGB) models.
+s0347	head	Fig.7:
+s0348	cap	Performance comparison of the proposed frailty detection models across evaluation metrics.
+s0349	head	Fig.8:
+s0350	cap	The ROC curves of the proposed detection models.
+s0351	head	Fig.9:
+s0352	cap	Evaluation results of the system’s real-time stream processing: (a) The number of messages sent/received as the number of users increases, (b) System throughput as the number of users increases, (c) The number of transactions (messages) processed per second (1,000 users), (d) The average response time of the system (1,000 users).
+s0353	ref	[1] M. Abbas and R. L. B. Jeann`es, “Acceleration-based gait analysis for frailty assessment in older adults,” Pattern Recognition Letters, vol. 161, pp. 45–51, 2022.
+s0354	ref	[2] I. Caliskanelli, S. Nefti-Meziani and A. Hodgson, “Kinecting frailty: A pilot study on frailty,” in Proceedings of the 4th International Conference Human Aspects IT Aged Population, Las Vegas, NV, USA, pp. 250–262, 2018.
+s0355	ref	[3] Y. Charlon, A. Piau, D. Brulin and E. Campo, “Design and evaluation of a connected insole to support healthy aging of frail patients at home,” Wireless Sensor Network, vol. 11, no. 5, pp. 67– 80, 2019.
+s0356	ref	[4] Y.-Y. Chou et al., “The application of machine learning for identifying frailty in older patients during hospital admission,” BMC Medical Informatics and Decision Making, vol. 24, no. 1, p. 270, 2024.
+s0357	ref	[5] Department of Older Persons, Situation of the Thai Older Persons 2023. [Online]. Available: https://www.dop.go.th/download/ statistics/th1738230377-2563_1.pdf. [Accessed: Dec. 15, 2025].
+s0358	ref	[6] F. Anabitarte-Garc ́ıa et al., “Early diagnosis of frailty: Technological and non-intrusive devices for clinical detection,” Ageing Research Reviews, vol. 70, p. 101399, 2021.
+s0359	ref	[7] L. P. Fried et al., “Frailty in older adults: Evidence for a phenotype,” The Journals of Gerontology: Series A, vol. 56, no. 3, pp. M146–M156, 2001.
+s0360	ref	[8] B. R. Greene, E. P. Doheny, R. A. Kenny and B. Caulfield, “Classification of frailty and falls history using a combination of sensor-based mobility assessments,” Physiological Measurement, vol. 35, no. 10, pp. 2053–2066, 2014.
+s0361	ref	[9] S. Kaur, A. Abdullah, N. N. Hairi, and S. K. Sivanesan, “Logistic regression modeling to predict sarcopenia frailty among aging adults,” International Journal of Advanced Computer Science and Applications, vol. 12, no. 8, 2021.
+s0362	ref	[10] I. Khemapech, “A real-time health monitoring and warning system,” in Proceedings of 2015 TRON Symposium, Tokyo, Japan, pp. 1–7, 2015.
+s0363	ref	[11] S. B. Khojasteh, J. R. Villar, C. Chira, V. Gonz ́alez and E. Mar ́ın, “Improving fall detection using an on-wrist wearable accelerometer,” Sensors, vol. 18, no. 5, Art. no. 1350, 2018.
+s0364	ref	[12] N. Millor et al., “Automatic Evaluation of the 30-s Chair Stand Test Using Inertial/Magnetic- Based Technology in an Older Prefrail Population,” in IEEE Journal of Biomedical and Health Informatics, vol. 17, no. 4, pp. 820-827, July 2013.
+s0365	ref	[13] Y. N. Panhwarr, F. Naghdy, D. Stirling, G. Naghdy and J. Potter, “Quantitative Frailty Assessment Based on Kinematic Parameters of Daily Living Activities,” 2020 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), Montreal, QC, Canada, pp. 4233-4238, 2020.
+s0366	ref	[14] D. M. Peters, S. L. Fritz and D. E. Krotish, “Assessing the reliability and validity of a shorter walk test compared with the 10-meter walk test for measurements of gait speed in healthy, older adults,” Journal of Geriatric Physical Therapy, vol. 36, no. 1, pp. 24–30, 2013.
+s0367	ref	[15] W. Sansrimahachai and M. Toahchoodee, “Mobile-phone based immobility tracking system for elderly care,” 2016 IEEE Region 10 Conference (TENCON), Singapore, pp. 3550-3553, 2016.
+s0368	ref	[16] W. Sansrimahachai, M. Toahchoodee, R. Piakaew, T. Vijitphu and S. Jeenboonmee, “Real-time fall risk assessment system based on acceleration data,” 2017 International Conference on Orange Technologies (ICOT), Singapore, pp. 33- 36, 2017.
+s0369	ref	[17] Sewio Networks, “SEWIO UWB real-time location system (RTLS),” [Online]. Available: https://www.sewio.net/ real-time-location-system-rtls-on-uwb/. [Accessed: Dec. 15, 2025].
+s0370	ref	[18] S. O. Slim, A. Atia, M. M. A. Elfattah and M. M. Mostafa, “Survey on human activity recognition based on acceleration data,” International Journal of Advanced Computer Science and Applications, vol. 10, no. 3, pp. 84–98, 2019.
+s0371	ref	[19] T. Tegou, I. Kalamaras, M. Tsipouras, N. Giannakeas, K. Votis and D. Tzovaras, “A low-cost indoor activity monitoring system for detecting frailty in older adults,” Sensors, vol. 19, no. 3, Art. no. 452, 2019.
+s0372	ref	[20] Q. Tian, Z. Salcic, K. I. -K. Wang and Y. Pan, “A Multi-Mode Dead Reckoning System for Pedestrian Tracking Using Smartphones,” in IEEE Sensors Journal, vol. 16, no. 7, pp. 2079- 2093, 2016.
+s0373	ref	[21] F. Wu, H. Zhao, Y. Zhao, and H. Zhong, “Development of a wearable-sensor-based fall detection system,” Int. J. Telemed. Appl., vol. 2015, Art. no. 576364, 2015.
+s0374	ref	[22] World Health Organization, “Ageing and health,” [Online]. Available: https: //www.who.int/news-room/fact-sheets/ detail/ageing-and-health. [Accessed: Dec. 15, 2025].
+s0375	ref	[23] Q.-L. Xue, “The frailty syndrome: Definition and natural history,” Clinics in Geriatric Medicine, vol. 27, no. 1, pp. 1–15, 2011.
+s0376	bio	Watsawee Sansrimahachai is a university lecturer and researcher who is passionate about conducting practical research and designing intelligent software solutions to solve a wide range of problems using intelligent approaches and cutting-edge technologies.
+s0377	bio	He received his Ph.D. in Computer Science from University of Southampton, UK.
+s0378	bio	His bachelor’s and master’s degree in computer science are from Thammasat University, Thailand.
+s0379	bio	He currently serves as an Assistant Professor of Computer Science at the School of Science and Technology, University of the Thai Chamber of Commerce.
+s0380	bio	His research interests focus on distributed computing, with particular emphasis on real-time stream processing for smart healthcare.
+s0381	bio	Manachai Toahchoodee is a Professor in the Computer Science Department at the University of the Thai Chamber of Commerce.
+s0382	bio	Prior to joining UTCC, he was a Senior Analyst at IBM Solutions Delivery Co., Ltd., Thailand.
+s0383	bio	He obtained his Ph.D. from Colorado State University under the supervision of Professor Indrakshi Ray.
+s0384	bio	His master’s degree in information technology is from King Mongkut’s University of Technology Thonburi, Bangkok, Thailand.
+s0385	bio	His Bachelor of Science degree in Mathematics is from King Mongkut’s Institute of Technology Thonburi, Bangkok, Thailand.
+s0386	bio	Dr. Toahchoodee’s research interests include computer security and privacy, ubiquitous computing and formal methods in software engineering.
+s0387	bio	Ittipong Khemapech is a Professor in the Computer Science Department at the University of the Thai Chamber of Commerce.
+s0388	bio	He obtained his Ph.D from University of St Andrews, Scotland.
+s0389	bio	His master’s degree in computer science is from National Institute of Development Administration, Bangkok, Thailand.
+s0390	bio	His Bachelor of Engineering degree in Civil Engineering is from Chiang Mai University, Thailand.
+s0391	bio	His research interests include wireless sensor networks, structural health monitoring, and quantum computing.

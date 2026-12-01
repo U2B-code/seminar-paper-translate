@@ -1,0 +1,178 @@
+# multi-word phrases: matched longest-first across consecutive words (case-insensitive)
+frailty syndrome	phr.	กลุ่มอาการเปราะบาง (ในผู้สูงอายุ)
+physiological reserves|physiological reserve	phr.	ศักยภาพสำรองทางสรีรวิทยา — ความสามารถสำรองของร่างกายที่ใช้รับมือความเจ็บป่วย/ความเครียด	เงินสำรอง	หัวใจของนิยาม frailty: เมื่อศักยภาพสำรองลดลง ร่างกายจะทรุดง่ายจากเรื่องเล็กน้อย
+key reserves	phr.	ศักยภาพสำรองที่สำคัญ (ของร่างกาย)
+activities of daily living|daily living activities	phr.	กิจวัตรประจำวัน (ADLs) เช่น อาบน้ำ แต่งตัว กินข้าว เดิน
+super-aged society	phr.	สังคมสูงวัยระดับสุดยอด (ผู้มีอายุ 65 ปีขึ้นไปเกิน 20% ของประชากร)
+aging society	phr.	สังคมสูงวัย
+machine learning	phr.	การเรียนรู้ของเครื่อง (Machine Learning: ให้คอมพิวเตอร์เรียนรู้รูปแบบจากข้อมูล)
+gait analysis	phr.	การวิเคราะห์การเดิน
+gait speed	phr.	ความเร็วการเดิน (ระยะทาง ÷ เวลา, เมตร/วินาที) — สูตร (3) ในตาราง 1
+gait characteristics	phr.	ลักษณะการเดิน (เช่น ความเร็ว ความยาวก้าว ความสม่ำเสมอ)
+gait patterns	phr.	รูปแบบการเดิน
+gait parameters	phr.	ค่าพารามิเตอร์การเดิน
+step length	phr.	ความยาวก้าว (ระยะทางเดิน ÷ จำนวนก้าว) — สูตร (1)
+step frequency	phr.	ความถี่การก้าว (จำนวนก้าวต่อวินาที) — สูตร (2)
+step regularity	phr.	ความสม่ำเสมอของการก้าว (เทียบเวลาก้าวซ้ายกับขวา) — สูตร (5)
+step detection	phr.	การตรวจจับการก้าว (นับก้าว)
+step event	phr.	เหตุการณ์การก้าว (ตรวจพบการก้าว 1 ครั้ง)
+step rate	phr.	อัตราการก้าว
+root mean square	phr.	รากที่สองของค่าเฉลี่ยกำลังสอง (RMS) — วัดขนาดเฉลี่ยของความเร่ง
+double-support time	phr.	ช่วงเวลาที่เท้าทั้งสองข้างแตะพื้นพร้อมกัน (ระหว่างก้าว)		นานขึ้น = เดินระวัง/ทรงตัวไม่มั่นคง
+push-off power	phr.	แรงถีบส่งตัว (กำลังจากข้อเท้า/น่องตอนปลายเท้าดันพื้นออกก้าว)
+variability control	phr.	การควบคุมความแปรปรวน (ของจังหวะการเดิน)
+muscle mass	phr.	มวลกล้ามเนื้อ
+muscle strength	phr.	ความแข็งแรงของกล้ามเนื้อ
+weight loss	phr.	น้ำหนักลด
+resistance training	phr.	การฝึกกล้ามเนื้อแบบมีแรงต้าน (เช่น ยางยืด ยกน้ำหนัก)
+protein supplementation	phr.	การเสริมโปรตีน
+balance exercises	phr.	การฝึกการทรงตัว
+preventive medicine	phr.	เวชศาสตร์ป้องกัน
+preventive interventions	phr.	มาตรการดูแลเชิงป้องกัน
+adverse health outcomes|adverse outcomes	phr.	ผลลัพธ์ทางสุขภาพที่ไม่พึงประสงค์ (หกล้ม พิการ เข้าโรงพยาบาล)
+quality of life	phr.	คุณภาพชีวิต
+mobility tests|mobility test	phr.	การทดสอบการเคลื่อนไหว (เช่น TUG, SiSt)
+timed up and go	phr.	การทดสอบลุกเดินไปกลับแบบจับเวลา (TUG)
+five times sit-to-stand	phr.	การทดสอบลุกนั่ง 5 ครั้ง (FTSS)
+quiet standing balance	phr.	การทรงตัวขณะยืนนิ่ง
+10-meter walk test|10-meter walk	phr.	การทดสอบเดิน 10 เมตร (10MWT) — วัดความเร็วการเดินมาตรฐานของผู้สูงอายุ
+inertial sensors	phr.	เซนเซอร์เฉื่อย (วัดความเร่ง/การหมุน)
+wearable sensors|wearable sensor	phr.	เซนเซอร์แบบสวมใส่
+wearable device	phr.	อุปกรณ์สวมใส่
+tri-axial accelerometer	phr.	เซนเซอร์วัดความเร่ง 3 แกน (X, Y, Z)
+elastic waist belt|elastic belt	phr.	เข็มขัด(คาดเอว)แบบยืดหยุ่น — ใช้ยึดแท็กไว้ที่เอว
+indoor positioning system|indoor positioning	phr.	ระบบระบุตำแหน่งภายในอาคาร (คล้าย GPS แต่ใช้ในอาคาร)
+positioning system	phr.	ระบบระบุตำแหน่ง
+uwb tag|uwb tags	phr.	แท็ก UWB — อุปกรณ์ส่งสัญญาณติดเอวผู้สูงอายุ (มีเซนเซอร์ความเร่ง)	ป้าย
+uwb anchors|uwb anchor	phr.	แองเคอร์ UWB — ตัวรับสัญญาณติดตั้งอยู่กับที่ ใช้เป็นจุดอ้างอิง (งานนี้ใช้ 4 ตัว)	สมอ
+sensing devices	phr.	อุปกรณ์ตรวจวัด
+signal transmitters	phr.	ตัวส่งสัญญาณ (= แท็ก)
+signal receivers	phr.	ตัวรับสัญญาณ (= แองเคอร์)
+reference points	phr.	จุดอ้างอิง (ตำแหน่งที่รู้พิกัดแน่นอน ใช้คำนวณตำแหน่งแท็ก)
+time difference of arrival	phr.	ผลต่างเวลาที่สัญญาณมาถึง (TDoA)
+real-time location server	phr.	เซิร์ฟเวอร์ระบุตำแหน่งแบบเรียลไทม์ (RTLS) — คำนวณพิกัดแท็กจาก TDoA
+area of interest	phr.	พื้นที่ที่ต้องการติดตาม
+location infrastructure	phr.	โครงสร้างพื้นฐานระบุตำแหน่ง (แองเคอร์ที่ติดตั้ง)
+location tracking	phr.	การติดตามตำแหน่ง
+location history	phr.	ประวัติตำแหน่ง
+message-oriented middleware	phr.	มิดเดิลแวร์สื่อสารด้วยข้อความ (MOM) — ตัวกลางรับ-ส่งข้อความระหว่างส่วนต่าง ๆ ของระบบ
+message topic	phr.	หัวข้อข้อความ (topic) ใน MOM — ช่องทางที่ผู้ส่งเผยแพร่และผู้รับสมัครรับข้อความ
+producer thread|producer threads	phr.	เธรดผู้ผลิตข้อความ (จำลองผู้ใช้ 1 คนที่ส่งข้อความเข้า MOM)
+communication packets	phr.	แพ็กเก็ตการสื่อสาร
+local server	phr.	เซิร์ฟเวอร์ภายใน (ติดตั้งที่ศูนย์ดูแลผู้สูงอายุ)
+client application	phr.	แอปพลิเคชันฝั่งผู้ใช้ (InPoSEC สำหรับผู้ดูแล)
+web services	phr.	เว็บเซอร์วิส (บริการที่เรียกผ่านเว็บ/API)
+event repository	phr.	คลังเก็บเหตุการณ์ (ฐานข้อมูลประวัติ)
+pattern analyzer service	phr.	บริการวิเคราะห์รูปแบบ (PAS) — รันแบบจำลองวิเคราะห์การเดินแบบเรียลไทม์
+stream events|stream event	phr.	เหตุการณ์ในกระแสข้อมูล (ข้อมูล 1 ชิ้นที่ไหลเข้ามา)
+input stream events	phr.	เหตุการณ์ขาเข้าในกระแสข้อมูล
+notification event	phr.	เหตุการณ์แจ้งเตือน
+notification message	phr.	ข้อความแจ้งเตือน
+data stream|data streams	phr.	กระแสข้อมูล (ข้อมูลที่ไหลเข้าต่อเนื่อง)
+data stream processing|stream processing	phr.	การประมวลผลกระแสข้อมูล — ประมวลผลข้อมูลทันทีที่ไหลเข้ามา ไม่ต้องเก็บลงฐานข้อมูลก่อน
+stream mining|data stream mining	phr.	การทำเหมืองกระแสข้อมูล — ค้นหารูปแบบ/รันแบบจำลองบนข้อมูลที่ไหลต่อเนื่อง
+stream processing engine	phr.	เอนจินประมวลผลกระแสข้อมูล
+stateful computation	phr.	การคำนวณแบบเก็บสถานะ (จำค่าสะสม เช่น จำนวนก้าวรวม)
+persistent storage	phr.	การจัดเก็บถาวร (ลงดิสก์/ฐานข้อมูล)
+tumbling distance window	phr.	หน้าต่างระยะทางแบบไม่ซ้อนทับ (dWin) — สะสมข้อมูลจนเดินครบ 10 เมตร แล้วคำนวณ 1 ครั้งและเริ่มนับใหม่	ตีลังกา	ไม่ใช่ "ตีลังกา"! tumbling = หน้าต่างต่อกันเป็นช่วงไม่ซ้อนทับ
+distance window	phr.	หน้าต่างระยะทาง (ตัดข้อมูลทุก ๆ ระยะทางที่กำหนด)
+distance threshold	phr.	เกณฑ์ระยะทาง (10 เมตร)
+sliding window	phr.	หน้าต่างเลื่อน (เลื่อนทีละตัวอย่าง ช่วงซ้อนทับกัน)
+time-based window	phr.	หน้าต่างตามเวลา (ตัดข้อมูลทุก 3 วินาที)
+distance-based window	phr.	หน้าต่างตามระยะทาง (ตัดข้อมูลทุก 10 เมตร)
+moving average threshold	phr.	เกณฑ์ค่าเฉลี่ยเคลื่อนที่ (MAT) — ใช้ค่าเฉลี่ยเคลื่อนที่เป็นเส้นเกณฑ์ ถ้าความเร่งเกินเส้น = 1 ก้าว
+moving average	phr.	ค่าเฉลี่ยเคลื่อนที่ (ค่าเฉลี่ยของ W ตัวอย่างล่าสุด)
+adaptive threshold	phr.	เกณฑ์แบบปรับตัว (เปลี่ยนตามข้อมูล ไม่ใช่ค่าคงที่)
+mean average filter	phr.	ตัวกรองค่าเฉลี่ย (ทำให้สัญญาณเรียบ ลดสัญญาณรบกวน)
+high-frequency noise	phr.	สัญญาณรบกวนความถี่สูง
+sensor drift	phr.	การเลื่อนค่าของเซนเซอร์ (ค่าเพี้ยนสะสมตามเวลา)
+motion artifacts	phr.	สิ่งแปลกปลอมในสัญญาณจากการเคลื่อนไหว (เช่น อุปกรณ์ขยับ/กระแทก)
+sampling frequency	phr.	ความถี่การสุ่มตัวอย่าง (จำนวนครั้งที่วัดต่อวินาที; 10 Hz = 10 ครั้ง/วินาที)
+time index	phr.	ดัชนีเวลา (ลำดับที่ของตัวอย่าง)
+window size	phr.	ขนาดหน้าต่าง (W = 20 ตัวอย่าง)
+raw data	phr.	ข้อมูลดิบ (ยังไม่ผ่านการประมวลผล)
+feature extraction	phr.	การสกัดคุณลักษณะ (คำนวณตัวแปรที่ใช้ป้อนแบบจำลองจากข้อมูลดิบ)
+feature vector|feature vectors	phr.	เวกเตอร์คุณลักษณะ — ชุดตัวเลข (ความยาวก้าว ความถี่ก้าว ความเร็ว RMS ความสม่ำเสมอ) ที่ป้อนให้แบบจำลอง
+classification features	phr.	คุณลักษณะสำหรับการจำแนก (ตัวแปรนำเข้าแบบจำลอง)
+gait-related features	phr.	คุณลักษณะเกี่ยวกับการเดิน (5 ตัวสุดท้ายในตาราง 1)
+statistical features	phr.	คุณลักษณะทางสถิติ (mean, min, max, SD ฯลฯ)
+activity classification	phr.	การจำแนกกิจกรรม (เดิน/ยืน/นั่ง/นอน) — ใช้คุณลักษณะ 12 ตัวแรก
+frailty classification	phr.	การจำแนกภาวะเปราะบาง (จำแนกเป็น YA / HOA / OAM)
+frailty detection	phr.	การตรวจจับภาวะเปราะบาง
+frailty assessment	phr.	การประเมินภาวะเปราะบาง
+classification model|classification models	phr.	แบบจำลองจำแนกประเภท
+class labels	phr.	ป้ายกำกับคลาส (ระบุว่าข้อมูลแต่ละตัวอย่างเป็นกลุ่ม YA, HOA หรือ OAM)
+training dataset	phr.	ชุดข้อมูลฝึก (ใช้สอนแบบจำลอง)
+supervised machine learning|supervised models	phr.	การเรียนรู้แบบมีผู้สอน (ฝึกจากข้อมูลที่มีคำตอบ/ป้ายกำกับ)
+decision tree|decision trees	phr.	ต้นไม้ตัดสินใจ (Decision Tree: DT) — แบบจำลองถามคำถามแบบใช่/ไม่ใช่ทีละขั้น
+support vector machine|support vector machines	phr.	ซัพพอร์ตเวกเตอร์แมชชีน (SVM) — หาเส้น/ระนาบแบ่งกลุ่มที่มีระยะขอบกว้างที่สุด
+support vector classification	phr.	การจำแนกด้วยซัพพอร์ตเวกเตอร์
+feedforward neural network|neural network	phr.	โครงข่ายประสาทเทียมแบบป้อนไปข้างหน้า (MLP)
+multi-layer perceptron	phr.	เพอร์เซปตรอนหลายชั้น (MLP) — โครงข่ายประสาทเทียมที่มีชั้นซ่อน
+random forest	phr.	Random Forest (ป่าสุ่ม) — รวมต้นไม้ตัดสินใจหลายต้น (100 ต้น) แล้วโหวตผล ได้ผลดีที่สุดในงานนี้: 87.32%, AUC 0.95
+extreme gradient boosting	phr.	XGBoost — สร้างต้นไม้ทีละต้นให้แก้ความผิดพลาดของต้นก่อน
+radial basis function	phr.	ฟังก์ชันฐานรัศมี (RBF) — เคอร์เนลของ SVM
+logistic regression	phr.	การถดถอยโลจิสติก — ทำนายความน่าจะเป็นของการเป็นกลุ่มหนึ่ง
+hidden layers	phr.	ชั้นซ่อน (ชั้นกลางของโครงข่ายประสาทเทียม)
+learning rate	phr.	อัตราการเรียนรู้ — ขนาดก้าวการปรับค่าน้ำหนักในแต่ละรอบ (MLP 0.3, XGBoost 0.03)
+complexity parameter	phr.	พารามิเตอร์ความซับซ้อน (C ของ SVM)
+confidence factor	phr.	ค่า confidence factor ของ J48 (ยิ่งน้อยยิ่งตัดแต่งกิ่งมาก)
+reduced-error pruning	phr.	การตัดแต่งกิ่งแบบลดความผิดพลาด (ในงานนี้ปิดไว้)
+tree depth	phr.	ความลึกของต้นไม้ (จำนวนชั้นการแบ่ง)
+boosting trees	phr.	ต้นไม้บูสติง (ต้นไม้ใน XGBoost)
+random feature selection	phr.	การสุ่มเลือกคุณลักษณะ (ในแต่ละจุดแบ่งของ Random Forest)
+minimum leaf instance weight	phr.	น้ำหนักขั้นต่ำของตัวอย่างในใบ (ใบต้องมีข้อมูลอย่างน้อยเท่านี้)
+hyperparameter tuning	phr.	การปรับจูนไฮเปอร์พารามิเตอร์ (หาค่าตั้งที่ดีที่สุดก่อนฝึก)
+10-fold crossvalidation|10-fold cross-validation	phr.	การตรวจสอบไขว้ 10 ส่วน — แบ่งข้อมูล 10 ส่วน ฝึก 9 ทดสอบ 1 สลับจนครบ 10 รอบแล้วเฉลี่ยผล
+confusion matrices|confusion matrix	phr.	เมทริกซ์ความสับสน — ตารางแถว = คลาสจริง, คอลัมน์ = คลาสที่ทำนาย ดูว่าสับสนกลุ่มไหนกับกลุ่มไหน
+false positive rate|false positives	phr.	อัตราผลบวกลวง — สัดส่วนคนที่ไม่เปราะบางแต่ถูกทำนายว่าเปราะบาง (เตือนผิด) RF = 6.3%
+misclassification rate|misclassification rates	phr.	อัตราการจำแนกผิด
+error rate|error rates	phr.	อัตราความผิดพลาด (ข้อความที่ส่ง/รับไม่สำเร็จ)
+receiver operating characteristic	phr.	ROC — กราฟ True Positive Rate เทียบ False Positive Rate ที่ทุกเกณฑ์ตัดสิน
+area under the roc curve	phr.	พื้นที่ใต้กราฟ ROC (AUC) — ยิ่งใกล้ 1 ยิ่งแยกกลุ่มได้ดี
+evaluation metrics	phr.	ตัวชี้วัดการประเมิน (Accuracy, Precision, Recall, F1, FPR)
+discriminative performance	phr.	ความสามารถในการแยกแยะกลุ่ม
+ensemble learning|ensemble models	phr.	การเรียนรู้แบบกลุ่ม — รวมผลจากหลายแบบจำลองเพื่อให้แม่นและเสถียรขึ้น
+learning paradigms	phr.	กระบวนทัศน์การเรียนรู้ (แนวคิดพื้นฐานของแต่ละอัลกอริทึม)
+state of the art	phr.	องค์ความรู้/เทคโนโลยีล่าสุดในสาขา		ไม่เกี่ยวกับ "ศิลปะ"
+real time	phr.	เวลาจริง (แบบเรียลไทม์)
+response time	phr.	เวลาตอบสนอง (จากส่งข้อความถึงได้รับ) — เฉลี่ย ~3 มิลลิวินาที
+concurrent users	phr.	ผู้ใช้งานพร้อมกัน
+maximum throughput	phr.	ปริมาณงานสูงสุดที่ระบบรองรับได้
+communication reliability	phr.	ความน่าเชื่อถือของการสื่อสาร (สัดส่วนข้อความที่ส่งสำเร็จ ≥ 99%)
+load and performance testing	phr.	การทดสอบภาระงานและประสิทธิภาพ
+operating system	phr.	ระบบปฏิบัติการ
+testing environment	phr.	สภาพแวดล้อมการทดสอบ (เครื่องและซอฟต์แวร์ที่ใช้ทดสอบ)
+testing round	phr.	รอบการทดสอบ
+public health service center	phr.	ศูนย์บริการสาธารณสุข (ของกรุงเทพมหานคร)
+senior club	phr.	ชมรมผู้สูงอายุ
+medical staff|medical staffs	phr.	บุคลากรทางการแพทย์
+older people|older adults|older person|older population|older patients	phr.	ผู้สูงอายุ
+healthy older adults|healthy older adult	phr.	ผู้สูงอายุที่สุขภาพดี (HOA)
+older adults with mobility problems	phr.	ผู้สูงอายุที่มีปัญหาการเคลื่อนไหว (OAM) — กลุ่มที่มีภาวะเปราะบาง
+healthy young adults|young adults	phr.	ผู้ใหญ่วัยหนุ่มสาว (YA)
+united nations	phr.	องค์การสหประชาชาติ
+user interface	phr.	ส่วนติดต่อผู้ใช้ (หน้าจอ)
+activity log	phr.	บันทึกกิจกรรม
+caregiver alerts|caregiver alert	phr.	การแจ้งเตือนผู้ดูแล
+indoor location tracking	phr.	การติดตามตำแหน่งภายในอาคาร
+open-source software	phr.	ซอฟต์แวร์โอเพนซอร์ส
+electronic medical record	phr.	เวชระเบียนอิเล็กทรอนิกส์
+imbalanced dataset	phr.	ชุดข้อมูลไม่สมดุล
+case definition	phr.	นิยามกรณี (เกณฑ์ระบุว่าใครเข้าข่ายภาวะนั้น)
+ubiquitous computing	phr.	คอมพิวเตอร์แบบแพร่หลาย (อุปกรณ์อัจฉริยะฝังอยู่รอบตัว)
+assistive technologies	phr.	เทคโนโลยีช่วยเหลือ (สำหรับผู้สูงอายุ/ผู้พิการ)
+et al	phr.	และคณะ
+in addition	phr.	นอกจากนี้
+in contrast	phr.	ในทางตรงข้าม
+in particular	phr.	โดยเฉพาะอย่างยิ่ง
+as follows	phr.	ดังต่อไปนี้
+such as	phr.	เช่น
+due to	phr.	เนื่องจาก
+based on	phr.	โดยอิงจาก / บนพื้นฐานของ
+in terms of	phr.	ในแง่ของ / ในด้าน
+at least	phr.	อย่างน้อย
+up to	phr.	สูงสุดถึง
+in real time	phr.	แบบเรียลไทม์ (ทันทีขณะเกิดเหตุการณ์)
+by default	phr.	โดยค่าเริ่มต้น
+to this end	phr.	เพื่อการนี้ / เพื่อบรรลุเป้าหมายนี้

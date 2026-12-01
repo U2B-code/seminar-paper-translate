@@ -1,0 +1,241 @@
+# forms(|)	pos	meaning in this paper	general meanings	note
+a|an	art.	หนึ่ง / (คำนำหน้านามเอกพจน์)
+abbas	name	Abbas — ชื่อผู้วิจัย (งานอ้างอิง [1])
+ability|capability	n.	ความสามารถ
+abnormality|abnormalities	n.	ความผิดปกติ (ของรูปแบบการเดิน)
+about	prep./adv.	ประมาณ / เกี่ยวกับ		ในส่วนผลทดลองใช้ในความหมาย "ประมาณ" เช่น about 0.1%
+above	prep.	เหนือ / ด้านบน	ข้างต้น	"installed above the area" = ติดตั้งไว้เหนือพื้นที่ (บนเพดาน/ที่สูง)
+acceleration	n.	ความเร่ง (ค่าที่เซนเซอร์วัดได้ในแกน X, Y, Z)	การเร่งความเร็ว	ข้อมูลหลักที่ใช้วิเคราะห์การเดินในงานนี้
+accelerometer|accelerometers	n.	เซนเซอร์วัดความเร่ง (แอคเซเลอโรมิเตอร์)		ในงานนี้เป็นแบบ 3 แกน ฝังอยู่ในแท็ก UWB
+access	n./v.	การเข้าถึง / เข้าถึง
+accessible	adj.	เข้าถึงได้ง่าย
+accompany|accompanies	v.	มาพร้อมกับ / เกิดควบคู่กับ
+according	adv.	ตาม (according to = ตามที่ ... ระบุ)
+account|accounted	v.	คิดเป็น (account for = คิดเป็นสัดส่วน)	บัญชี	"accounted for 20.17%" = คิดเป็น 20.17%
+accumulate|accumulated	v.	สะสม		ระยะทางเดินสะสม (accumulated walking distance)
+accuracy|accuracies	n.	ความแม่นยำ (สัดส่วนการทำนายถูกทั้งหมด)		ตัวชี้วัดหลักของแบบจำลอง: RF ได้ 87.32%
+accurate	adj.	แม่นยำ / ถูกต้อง
+accurately	adv.	อย่างแม่นยำ
+achieve|achieved|achieving	v.	ได้ผลลัพธ์ / ทำได้ / บรรลุ		เช่น achieved accuracy = ได้ความแม่นยำ
+across	prep.	ในทุก ... / ครอบคลุม / ข้าม	ข้ามผ่าน	"across multiple systems" = ในหลายระบบของร่างกาย
+activemq	name	Apache ActiveMQ — ซอฟต์แวร์ตัวกลางรับส่งข้อความ (message broker) ที่ใช้เป็น MOM
+activity|activities	n.	กิจกรรม (ทางกาย เช่น เดิน ยืน นั่ง นอน)
+act|acts	v.	ทำหน้าที่ (act as = ทำหน้าที่เป็น)	การกระทำ
+actual	adj.	จริง (ข้อมูลจริง)
+adaptive	adj.	แบบปรับตัว (ปรับค่าตามข้อมูลอัตโนมัติ)		adaptive threshold = เกณฑ์ที่เปลี่ยนตามค่าเฉลี่ยเคลื่อนที่ ไม่ใช่ค่าคงที่
+adapt|adapts	v.	ปรับตัว / ปรับให้เหมาะ
+addition	n.	การเพิ่ม (in addition = นอกจากนี้)	การบวก
+additional	adj.	เพิ่มเติม
+address|addressed|addresses	v.	แก้ปัญหา / จัดการกับ / ตอบสนอง (ข้อกำหนด)	ที่อยู่	ในบทความหมายถึง "แก้ปัญหา/รับมือ" ไม่ใช่ที่อยู่
+adjust	v.	ปรับ / ปรับตัว
+adls	abbr.	ADLs — กิจวัตรประจำวัน (Activities of Daily Living)		เช่น อาบน้ำ แต่งตัว เดิน กินข้าว
+adopt|adopted	v.	นำมาใช้
+adult|adults	n.	ผู้ใหญ่		older adults = ผู้สูงอายุ
+advanced	adj.	ขั้นสูง / ทันสมัย
+advance|advances	n.	ความก้าวหน้า
+advantage|advantages	n.	ข้อดี / ข้อได้เปรียบ
+adverse	adj.	ไม่พึงประสงค์ / เป็นผลเสีย		adverse health outcomes = ผลลัพธ์สุขภาพที่ไม่ดี เช่น หกล้ม เข้าโรงพยาบาล
+advice	n.	คำแนะนำ
+affect|affected	v.	ได้รับผลกระทบ / ส่งผลต่อ
+after	prep./conj.	หลังจาก
+age	n.	อายุ / วัย
+age-related	adj.	ที่เกี่ยวข้องกับอายุ / ที่เกิดตามวัย
+aged	adj.	อายุ ... (aged 65 = อายุ 65 ปี)	สูงอายุ
+aging|ageing	n./adj.	การสูงวัย / ภาวะสูงอายุ		aging society = สังคมสูงวัย
+agree|agreed	v.	เห็นชอบ / ตกลง
+ai	abbr.	AI — ปัญญาประดิษฐ์ (Artificial Intelligence)
+aim|aimed|aims	v.	มุ่งหมาย / มีเป้าหมายเพื่อ
+ajax	abbr.	AJAX — เทคนิคเว็บที่ดึงข้อมูลเบื้องหลังโดยไม่ต้องโหลดหน้าใหม่ (Asynchronous JavaScript and XML)
+al	abbr.	al. — ย่อจาก et al. = และคณะ
+alert|alerts	n.	การแจ้งเตือน		caregiver alert = การแจ้งเตือนผู้ดูแล
+algorithm|algorithms	n.	อัลกอริทึม (ขั้นตอนวิธีการคำนวณ)
+all	det./pron.	ทั้งหมด / ทุก
+allow|allowing|allows	v.	ทำให้ ... ได้ / ช่วยให้	อนุญาต	ในบทความมักแปลว่า "ทำให้สามารถ" มากกว่า "อนุญาต"
+along	prep.	ตาม / ไปตาม (along with = พร้อมกับ)		"along the three axes" = ในแนวทั้ง 3 แกน
+already	adv.	แล้ว / เรียบร้อยแล้ว
+also	adv.	ด้วย / ยัง ... อีกด้วย
+alter|alters	v.	เปลี่ยนแปลง
+although	conj.	แม้ว่า
+among	prep.	ในบรรดา / ในหมู่ / ระหว่าง
+analyse|analyze|analyzed|analyzes|analyzing	v.	วิเคราะห์
+analysis	n.	การวิเคราะห์		gait analysis = การวิเคราะห์การเดิน
+analyzer	n.	ตัววิเคราะห์		Pattern Analyzer Service (PAS) = บริการวิเคราะห์รูปแบบ
+anchor|anchors	n.	แองเคอร์ UWB — ตัวรับสัญญาณที่ติดตั้งอยู่กับที่ ใช้เป็นจุดอ้างอิงตำแหน่ง	สมอเรือ / ผู้ประกาศข่าว / จุดยึด	ห้ามแปลว่าสมอเรือ! ในระบบ UWB "anchor" คืออุปกรณ์รับสัญญาณติดผนัง/เพดาน (งานนี้ติด 4 ตัว) ที่วัดเวลาสัญญาณจากแท็กเพื่อคำนวณตำแหน่ง
+and	conj.	และ
+another	det.	อีก ... หนึ่ง
+any	det.	ใด ๆ
+apache	name	Apache — มูลนิธิซอฟต์แวร์โอเพนซอร์ส (ผู้พัฒนา ActiveMQ)
+appear	v.	ปรากฏ / แสดงออกมา
+application|applications	n.	แอปพลิเคชัน (โปรแกรม)	การนำไปใช้ / ใบสมัคร	client application = แอปฝั่งผู้ใช้ (InPoSEC)
+apply|applied|applies	v.	นำมาใช้ / ประยุกต์ใช้
+approach|approaches|approached	n./v.	แนวทาง / วิธีการ; (v.) ศึกษาโดยใช้มุมมอง	เข้าใกล้
+appropriate	adj.	เหมาะสม
+approximate	adj.	โดยประมาณ
+approximately	adv.	ประมาณ
+architecture	n.	สถาปัตยกรรม (ของระบบ: โครงสร้างส่วนประกอบและการเชื่อมต่อ)	สถาปัตยกรรมอาคาร	ในบทความหมายถึงสถาปัตยกรรมระบบคอมพิวเตอร์ (รูปที่ 1)
+are|is|was|were|be|been|being	v.	เป็น / อยู่ / ถูก (ใน passive voice)
+area	n.	พื้นที่ / สาขา (research area = สาขาวิจัย)
+arrival	n.	การมาถึง		on arrival = ทันทีที่ข้อมูลมาถึง; Time Difference of Arrival = ความต่างเวลาที่สัญญาณมาถึง
+art	n.	ศิลปะ (ในวลี state of the art = องค์ความรู้/เทคโนโลยีล่าสุด)
+artifact|artifacts	n.	สิ่งแปลกปลอมในสัญญาณ (สัญญาณรบกวนที่ไม่ได้มาจากสิ่งที่ต้องการวัด)	สิ่งประดิษฐ์ / โบราณวัตถุ	motion artifacts = สัญญาณเพี้ยนจากการขยับ/สั่นของอุปกรณ์
+as	conj./prep.	เป็น / ในฐานะ / ขณะที่ / ดังที่
+aspect|aspects	n.	แง่มุม / ด้าน
+assess|assessed	v.	ประเมิน
+assessment|assessments	n.	การประเมิน		frailty assessment = การประเมินภาวะเปราะบาง
+assign|assigning	v.	กำหนด / มอบหมาย		assigning class labels = ใส่ป้ายกำกับกลุ่มให้ข้อมูล
+assist	v.	ช่วย / ช่วยเหลือ
+assistive	adj.	ที่ช่วยเหลือ (assistive technologies = เทคโนโลยีช่วยเหลือผู้สูงอายุ/ผู้พิการ)
+associate|associated	v.	เกี่ยวข้องกับ / สัมพันธ์กับ
+asynchronous	adj.	แบบอะซิงโครนัส (ทำงานเบื้องหลังโดยไม่ต้องรอ)
+at	prep.	ที่ / ณ
+attach|attached	v.	ติด / ยึดติด
+attribute|attributed	v.	เป็นผลมาจาก (be attributed to = มีสาเหตุมาจาก)
+attributes	n.	คุณลักษณะ / ตัวแปรนำเข้า (ของแบบจำลอง)	คุณสมบัติ	input attributes = ตัวแปรนำเข้า (เท่ากับ features)
+auc	abbr.	AUC — พื้นที่ใต้กราฟ ROC (0.5 = เดาสุ่ม, 1.0 = สมบูรณ์แบบ)		RF ได้ 0.95 สูงสุด
+authenticated	adj.	ที่มีการยืนยันตัวตน
+author|authors	n.	ผู้เขียน / คณะผู้วิจัย
+automatic	adj.	อัตโนมัติ
+automatically	adv.	โดยอัตโนมัติ
+available	adj.	ที่มีอยู่ / ที่ใช้ได้
+average	n./adj.	ค่าเฉลี่ย / เฉลี่ย
+averaging	n.	การหาค่าเฉลี่ย
+b|b)-(f	label	(b) — รูปย่อยที่ 2 ((b)-(f) = รูปย่อย b ถึง f)
+backend	adj.	ฝั่งเบื้องหลัง (เซิร์ฟเวอร์ที่ผู้ใช้ไม่เห็น)
+balance	n.	การทรงตัว	ความสมดุล / ยอดเงินคงเหลือ	ในบริบทสุขภาพ = การทรงตัว; "balance between sensitivity and precision" = ความสมดุล
+balanced	adj.	สมดุล
+bangkok	name	กรุงเทพมหานคร
+based	adj./v.	อาศัย / บนพื้นฐานของ (based on = โดยอิงจาก)
+basically	adv.	โดยพื้นฐาน
+basis	adj.	พื้นฐาน (Radial Basis Function = ฟังก์ชันฐานรัศมี)
+because	conj.	เพราะ
+become|becoming	v.	กลายเป็น
+before	prep./conj.	ก่อน
+began	v.	เริ่ม (อดีตของ begin)
+behavioral	adj.	ทางพฤติกรรม
+behavior|behaviors	n.	พฤติกรรม
+below	prep.	ต่ำกว่า
+belt	n.	เข็มขัด		elastic waist belt = เข็มขัดคาดเอวแบบยืดหยุ่น (ใช้ยึดแท็ก)
+best	adj.	ดีที่สุด
+between	prep.	ระหว่าง
+beyond	prep.	เกิน / มากกว่า
+billion	num.	พันล้าน
+blueprint	n.	พิมพ์เขียว / แบบแผนต้นแบบ
+bluetooth-based	adj.	ที่ใช้บลูทูธ
+body|bodies	n.	ร่างกาย
+boosting	n.	บูสติง — เทคนิครวมต้นไม้หลายต้นโดยต้นใหม่แก้ข้อผิดพลาดของต้นก่อน		Extreme Gradient Boosting = XGBoost
+both	det.	ทั้งสอง
+broadly	adv.	อย่างกว้าง ๆ
+build|builds	v.	สร้าง / ต่อยอด (build on = ต่อยอดจาก)		
+building	n.	อาคาร (main building = อาคารหลัก)
+but	conj.	แต่
+by	prep.	โดย / ภายใน (เวลา) / ทีละ		"by 2050" = ภายในปี 2050; "increased by 200" = เพิ่มทีละ 200
+byte|bytes	n.	ไบต์ (หน่วยขนาดข้อมูล)
+c	label	(c) — รูปย่อยที่ 3 / หรือพารามิเตอร์ C ของ SVM
+c-support	n.	C-Support Vector Classification — รูปแบบ SVM สำหรับจำแนก ที่ใช้พารามิเตอร์ C
+c-svc	abbr.	C-SVC — C-Support Vector Classification (ชนิดของ SVM)
+c4.5	n.	C4.5 — อัลกอริทึมสร้างต้นไม้ตัดสินใจ (ใน WEKA เรียก J48)
+cache	n.	แคช (หน่วยความจำความเร็วสูงใน CPU)
+calculate|calculated	v.	คำนวณ
+calculation	n.	การคำนวณ
+caliskanelli	name	Caliskanelli — ชื่อผู้วิจัย (งานอ้างอิง [2])
+call|called	v.	เรียกว่า / ถูกเรียก (ฟังก์ชัน)
+can|could	v.	สามารถ / อาจ
+capable	adj.	สามารถ
+capacity	n.	ขีดความสามารถ (ปริมาณงานสูงสุด)
+capture|captured	v.	เก็บ (ข้อมูล) / รับ (สัญญาณ) / จับ (รูปแบบ)	จับกุม	ในบทความ = รับ/เก็บข้อมูล หรือ "จับรูปแบบความสัมพันธ์"
+care	n.	การดูแล		elderly care = การดูแลผู้สูงอายุ
+carefully	adv.	อย่างรอบคอบ
+caregiver|caregivers	n.	ผู้ดูแล (ผู้ดูแลผู้สูงอายุ)
+case|cases	n.	กรณี / ราย	กล่อง / คดี	positive frailty cases = รายที่มีภาวะเปราะบางจริง
+categorize|categorized	v.	จัดกลุ่ม / จำแนกประเภท
+cause|caused|causes	v./n.	ทำให้เกิด / สาเหตุ
+center	n.	ศูนย์ (ศูนย์บริการ / ศูนย์ดูแล)
+central	adj.	เป็นศูนย์กลาง / หลัก
+challenge|challenges	n.	ความท้าทาย / ปัญหา
+change|changes	n.	การเปลี่ยนแปลง
+changing	adj.	ที่เปลี่ยนไป
+channel	n.	ช่องทาง (สื่อสาร)
+characteristic|characteristics	n.	ลักษณะ / คุณลักษณะ		gait characteristics = ลักษณะการเดิน (ความเร็ว ความยาวก้าว ฯลฯ); Receiver Operating Characteristic = ROC
+characterize|characterized	v.	บ่งบอกลักษณะ / มีลักษณะ (characterized by = มีลักษณะคือ)
+charlon	name	Charlon — ชื่อผู้วิจัย (งานอ้างอิง [3])
+chatgpt	name	ChatGPT — แชตบอต AI ของ OpenAI
+checking	n.	การตรวจ (grammar checking = ตรวจไวยากรณ์)
+choose|chosen	v.	เลือก
+chou	name	Chou — ชื่อผู้วิจัย (งานอ้างอิง [4])
+class	n.	คลาส / กลุ่มเป้าหมายที่ต้องการทำนาย (ใน ML)	ชั้นเรียน / ระดับ	ในงานนี้มี 3 คลาส: YA, HOA, OAM; class label = ป้ายกำกับกลุ่ม
+classification	n.	การจำแนกประเภท (classification ใน ML)		frailty classification = จำแนกว่าอยู่กลุ่มไหน (YA/HOA/OAM)
+classifier	n.	ตัวจำแนก (แบบจำลองที่จำแนกประเภท)
+classify|classifying	v.	จำแนก
+clear	adj.	ชัดเจน
+client	n.	ฝั่งผู้ใช้ (ไคลเอนต์)	ลูกค้า	client application = แอปที่ผู้ดูแลใช้ ไม่ใช่ "ลูกค้า"
+clinical	adj.	ทางคลินิก (ทางการแพทย์ที่ใช้กับผู้ป่วย)
+clinically	adv.	ในทางคลินิก
+cloud-based	adj.	บนคลาวด์
+club	n.	ชมรม		senior club = ชมรมผู้สูงอายุ
+cognitive	adj.	ด้านการรู้คิด (ความจำ การคิด)
+collect|collected|collecting|collects	v.	เก็บ / รวบรวม (ข้อมูล)
+collection	n.	การเก็บ (ข้อมูล)		data collection = การเก็บข้อมูล
+combination	n.	การผสม / การรวมกัน (in combination with = ร่วมกับ)
+combine|combining	v.	รวม / ผสาน
+comfort	n.	ความสบาย
+common	adj.	พบบ่อย / ทั่วไป
+commonly	adv.	โดยทั่วไป / บ่อย
+communication	n.	การสื่อสาร (รับส่งข้อมูล/ข้อความ)
+comparative	adj.	เชิงเปรียบเทียบ
+compare|compared|comparing	v.	เปรียบเทียบ
+comparison	n.	การเปรียบเทียบ
+complex	adj.	ซับซ้อน
+complexity	n.	ความซับซ้อน		complexity parameter (C) ของ SVM = ค่าลงโทษความผิดพลาด ยิ่งสูงยิ่งพยายามจำแนกข้อมูลฝึกให้ถูกทุกจุด
+component|components	n.	ส่วนประกอบ
+comprehensive	adj.	ครอบคลุม / ครบถ้วน
+comprise|comprises	v.	ประกอบด้วย
+computation	n.	การคำนวณ		stateful computation = การคำนวณที่เก็บสถานะ/ค่าสะสม
+compute|computed	v.	คำนวณ
+computer|computers	n.	คอมพิวเตอร์
+computerbased|computer-based	adj.	ที่ใช้คอมพิวเตอร์
+computing	n.	การประมวลผล / คอมพิวติง		ubiquitous computing = คอมพิวเตอร์แบบแพร่หลาย (ฝังอยู่ทุกที่)
+concept	n.	แนวคิด
+conceptualization	n.	การสร้างแนวคิด (บทบาทผู้เขียน)
+concern	n.	ความกังวล / ประเด็นที่ต้องให้ความสำคัญ
+conciseness	n.	ความกระชับ
+conclusion|conclusions	n.	บทสรุป
+concrete	adj.	เป็นรูปธรรม	คอนกรีต	no concrete result = ไม่มีผลลัพธ์เป็นตัวเลขชัดเจน
+concurrent	adj.	พร้อมกัน (ผู้ใช้ที่ใช้งานในเวลาเดียวกัน)		concurrent users = ผู้ใช้งานพร้อมกัน
+condition|conditions	n.	ภาวะ / อาการ (ทางสุขภาพ) / สภาวะ (ของการทดลอง)	เงื่อนไข	"health condition" = ภาวะสุขภาพ; "under this condition" = ภายใต้สภาวะนี้
+conduct|conducted	v.	ดำเนินการ / ทำ (การทดลอง)
+confidence	n.	ความเชื่อมั่น		confidence factor (J48) = ค่าที่ควบคุมการตัดแต่งกิ่ง ยิ่งน้อยยิ่งตัดมาก
+configuration|configurations	n.	การตั้งค่า / รูปแบบการตั้งค่า
+configure|configured	v.	ตั้งค่า
+confusion	n.	ความสับสน		confusion matrix = ตารางเทียบคลาสจริงกับคลาสที่ทำนาย
+consecutive	adj.	ต่อเนื่องกัน / ติดกัน
+considerable	adj.	มากพอสมควร / มีนัยสำคัญ
+consist|consisted|consisting	v.	ประกอบด้วย
+consistent	adj.	สม่ำเสมอ / สอดคล้อง
+consistently	adv.	อย่างสม่ำเสมอ
+construct|constructing	v.	สร้าง
+construction	n.	การสร้าง
+contact	n.	การติดต่อ (contact information = ข้อมูลติดต่อ)
+contain|containing	v.	ประกอบด้วย / มี
+content	n.	เนื้อหา
+context	n.	บริบท
+context-aware	adj.	รับรู้บริบท (ใช้ข้อมูลแวดล้อม เช่น ตำแหน่ง มาช่วยตัดสิน)
+continue|continues	v.	ดำเนินต่อ / ยังคง
+continuous	adj.	ต่อเนื่อง
+continuously	adv.	อย่างต่อเนื่อง
+contrast	n.	ความแตกต่าง (in contrast = ในทางตรงข้าม)
+contribution|contributions	n.	ส่วนร่วม / ผลงานที่เพิ่มให้แก่องค์ความรู้	การบริจาค	ใน paper = "contribution" คือสิ่งใหม่ที่งานนี้นำเสนอ (มี 4 ข้อ)
+contributor|contributors	n.	ปัจจัยร่วม / ปัจจัยที่มีส่วนทำให้เกิด	ผู้มีส่วนร่วม
+control	n.	การควบคุม		variability control = การควบคุมความแปรปรวนของการเดิน
+conventional	adj.	แบบดั้งเดิม / ทั่วไป
+core|cores	n.	คอร์ (หน่วยประมวลผลใน CPU)
+correctly	adv.	อย่างถูกต้อง
+corresponding	adj.	ที่สอดคล้องกัน / ที่ตรงกัน
+countries|country	n.	ประเทศ
+cover|covered	v.	ครอบคลุม / เดินได้ระยะ (covered 10 meters = เดินครบ 10 เมตร)
+create|created	v.	สร้าง
+critical	adj.	สำคัญยิ่ง	วิกฤต / วิจารณ์
+crossvalidation|cross-validation	n.	การตรวจสอบไขว้ (แบ่งข้อมูลสลับกันเป็นชุดฝึก/ชุดทดสอบ)		10-fold = แบ่ง 10 ส่วน ฝึก 9 ทดสอบ 1 วนครบ 10 รอบ
+crucial	adj.	สำคัญอย่างยิ่ง
+current	adj.	ปัจจุบัน
+curve|curves	n.	เส้นกราฟ		ROC curve = กราฟ ROC
+d	label	(d) — รูปย่อยที่ 4

@@ -1,0 +1,313 @@
+# forms(|)	pos	meaning in this paper	general meanings	note
+m.t	abbr.	M.T. — อักษรย่อชื่อผู้เขียน Manachai Toahchoodee
+ma(n|ma	sym.	MA(n) — ค่าเฉลี่ยเคลื่อนที่ ณ ดัชนีเวลา n (สมการ 6)
+machine|machines	n.	เครื่อง / เครื่องจักร		machine learning = การเรียนรู้ของเครื่อง; server machine = เครื่องเซิร์ฟเวอร์
+machine-learning|machine-learning–based	adj.	ที่ใช้การเรียนรู้ของเครื่อง
+main	adj.	หลัก
+maintain|maintaining|maintains	v.	รักษาไว้ / คงไว้
+major	adj.	สำคัญ / หลัก
+make|makes|making	v.	ทำ / ทำให้
+manner	n.	ลักษณะ / วิธี
+manuscript	n.	ต้นฉบับ (บทความ)
+many	det.	มาก / หลาย
+map	n.	แผนที่ (ผังอาคาร)
+mass	n.	มวล (muscle mass = มวลกล้ามเนื้อ)
+mat	abbr.	MAT — เกณฑ์ค่าเฉลี่ยเคลื่อนที่ (Moving Average Threshold) ใช้ตรวจจับก้าว		นับเป็น 1 ก้าวเมื่อความเร่งสูงกว่าค่าเฉลี่ยเคลื่อนที่
+matrix|matrices	n.	เมทริกซ์ (ตาราง)		confusion matrix = ตารางคลาสจริง vs คลาสที่ทำนาย
+maximum	adj.	สูงสุด
+may	v.	อาจ
+mb	abbr.	MB — เมกะไบต์
+mean	n./adj.	ค่าเฉลี่ย	หมายความว่า	mean age = อายุเฉลี่ย; Mean (ตาราง 1) = ค่าเฉลี่ยความเร่ง
+measure|measured	v.	วัด
+measurement|measurements	n.	ค่าที่วัดได้ / การวัด		sensor measurements = ค่าที่เซนเซอร์วัดได้
+measures	n.	ตัวชี้วัด
+measuring	v.	การวัด
+mechanism|mechanisms	n.	กลไก
+mediator	n.	ตัวกลาง
+medical	adj.	ทางการแพทย์
+medication	n.	ยา / การใช้ยา
+medicine	n.	การแพทย์ (preventive medicine = เวชศาสตร์ป้องกัน)	ยา
+meet|meets	v.	ตรงตาม (ข้อกำหนด)	พบปะ
+member|members	n.	สมาชิก / บุคคล (staff members = เจ้าหน้าที่)
+message|messages	n.	ข้อความ (ข้อมูลที่รับส่งผ่าน MOM)
+message-oriented	adj.	ที่สื่อสารด้วยข้อความ		message-oriented middleware (MOM)
+method	n.	วิธีการ
+methodology	n.	ระเบียบวิธีวิจัย
+metric|metrics	n.	ตัวชี้วัด (accuracy, precision, recall, F1 ฯลฯ)
+microservice	n.	ไมโครเซอร์วิส — บริการซอฟต์แวร์ขนาดเล็กที่ทำงานแยกอิสระ		แบบจำลองถูกติดตั้งเป็นบริการแยกสำหรับตรวจจับ
+middleware	n.	มิดเดิลแวร์ — ซอฟต์แวร์ตัวกลางเชื่อมระบบต่าง ๆ
+million	num.	ล้าน
+millisecond|milliseconds	n.	มิลลิวินาที (1/1000 วินาที)
+millor	name	Millor — ชื่อผู้วิจัย (งานอ้างอิง [12])
+minimizing	v.	ลดให้น้อยที่สุด
+minimum	adj./n.	ขั้นต่ำ / ค่าต่ำสุด		Min (ตาราง 1) = ค่าความเร่งต่ำสุดในหน้าต่าง
+mining	n.	การทำเหมือง (ข้อมูล) — การค้นหารูปแบบในข้อมูล	การทำเหมืองแร่	stream mining = ทำเหมืองบนกระแสข้อมูลที่ไหลต่อเนื่อง
+minor	adj.	เล็กน้อย
+minute|minutes	n.	นาที
+misclassification	n.	การจำแนกผิด
+misclassifying	v.	จำแนกผิด
+mitigate	v.	บรรเทา / ลด
+mlp	abbr.	MLP — โครงข่ายประสาทเทียมหลายชั้น (Multi-layer Perceptron)
+mobile	adj.	เคลื่อนที่ได้ / มือถือ
+mobility	n.	ความสามารถในการเคลื่อนไหว/เคลื่อนที่		mobility problems = ปัญหาการเคลื่อนไหว (กลุ่ม OAM); mobility test = การทดสอบการเคลื่อนไหว
+mobility-related	adj.	ที่เกี่ยวกับการเคลื่อนที่
+model|models	n.	แบบจำลอง (โมเดล ML)	นายแบบ / รุ่น	"communication model" = รูปแบบการสื่อสาร
+modeling	n.	การสร้างแบบจำลอง
+moderately	adv.	ปานกลาง
+mom	abbr.	MOM — มิดเดิลแวร์สื่อสารด้วยข้อความ (Message-Oriented Middleware) ในงานนี้คือ Apache ActiveMQ	แม่ (mom)	ห้ามแปลว่า "แม่"! เป็นศูนย์กลางรับส่งข้อมูลทั้งระบบ
+momentum	n.	โมเมนตัม — ค่าที่ทำให้การปรับน้ำหนักของ MLP ต่อเนื่องจากรอบก่อน ช่วยเรียนรู้เร็วและไม่ติดค่าต่ำสุดเฉพาะที่	โมเมนตัม (ฟิสิกส์)
+monitor|monitors	v.	เฝ้าติดตาม	จอภาพ
+monitoring	n.	การเฝ้าติดตาม
+more|most	adj./adv.	มากกว่า / มากที่สุด
+moreover	adv.	ยิ่งไปกว่านั้น
+motion	n.	การเคลื่อนไหว
+motion-induced	adj.	ที่เกิดจากการเคลื่อนไหว
+mount|mounted	v.	ติดตั้ง / ติด (บนร่างกาย)
+move	v.	เคลื่อนที่
+movement|movements	n.	การเคลื่อนไหว / การเคลื่อนที่
+moving	adj.	เคลื่อนที่ (moving average = ค่าเฉลี่ยเคลื่อนที่)
+movingaveragefilter	func.	movingAverageFilter — ฟังก์ชันกรองข้อมูลด้วยค่าเฉลี่ยเคลื่อนที่ในรหัสเทียม
+mqtt	abbr.	MQTT — โปรโตคอลรับส่งข้อความน้ำหนักเบาแบบ publish/subscribe นิยมใช้กับ IoT
+multi-layer	adj.	หลายชั้น
+multiple	adj.	หลาย
+muscle|muscles	n.	กล้ามเนื้อ
+must	v.	ต้อง
+n	sym.	n — ดัชนีเวลา (ลำดับตัวอย่าง) ในสมการ
+namely	adv.	ได้แก่ / กล่าวคือ
+national	adj.	ระดับชาติ
+nation|nations	n.	ชาติ (United Nations = องค์การสหประชาชาติ)
+naturally	adv.	โดยธรรมชาติ
+necklace	n.	สร้อยคอ (ตำแหน่งติดเซนเซอร์)
+need|needs	n.	ความจำเป็น / ความต้องการ
+neighboring	adj.	ข้างเคียง (ตัวอย่างที่อยู่ติดกัน)
+network	n.	เครือข่าย / โครงข่าย (neural network = โครงข่ายประสาทเทียม)
+neural	adj.	ประสาท (neural network = โครงข่ายประสาทเทียม)
+new	adj.	ใหม่
+next	adv./adj.	ต่อมา / ถัดไป
+no	det.	ไม่มี
+node|nodes	n.	โหนด (หน่วยคำนวณในแต่ละชั้นของโครงข่ายประสาท)
+noise	n.	สัญญาณรบกวน	เสียงรบกวน
+noisy	adj.	มีสัญญาณรบกวน
+non-intrusive	adj.	ไม่รบกวน/ไม่ล่วงล้ำผู้ใช้ (ไม่ต้องติดอุปกรณ์บนตัวหรือรบกวนชีวิตประจำวัน)
+non-sensor-derived	adj.	ที่ไม่ได้มาจากเซนเซอร์
+nonlinear	adj.	ไม่เป็นเชิงเส้น
+not	adv.	ไม่
+note	v.	สังเกต / พึงทราบ (Note that = ทั้งนี้ / โปรดทราบว่า)
+notification|notifications	n.	การแจ้งเตือน
+notified	v.	ได้รับแจ้ง
+now	adv.	ตอนนี้ / ต่อไป
+number|numbers	n.	จำนวน / ตัวเลข
+nutritional	adj.	ด้านโภชนาการ
+oam	abbr.	OAM — ผู้สูงอายุที่มีปัญหาการเคลื่อนไหว (Older Adults with Mobility problems) 32 คน = กลุ่มเปราะบางจากภาวะมวลกล้ามเนื้อน้อย		ในรหัสเทียม ถ้าทำนายได้ "OAM" ระบบจะส่งแจ้งเตือน
+objective	n./adj.	วัตถุประสงค์; (adj.) เป็นปรนัย (วัดได้ ไม่ขึ้นกับความเห็นคน)		"objective approach" = แนวทางที่เป็นปรนัย
+object|objects	n.	วัตถุ / สิ่งของ
+observation	n.	ข้อสังเกต
+observed	adj.	ที่สังเกตได้ / ที่พบ
+obtain|obtained|obtaining	v.	ได้รับ / ได้มา
+occur	v.	เกิดขึ้น
+of	prep.	ของ / แห่ง
+offer|offers	v.	ให้ / มี (ข้อดี)
+often	adv.	บ่อยครั้ง
+older	adj.	สูงอายุ (older people/adults = ผู้สูงอายุ)	แก่กว่า
+on	prep.	บน / เกี่ยวกับ / ที่
+once	conj.	เมื่อ / ทันทีที่
+one	num./pron.	หนึ่ง
+open-source	adj.	โอเพนซอร์ส (ซอร์สโค้ดเปิดเผย ใช้ฟรี)
+operate|operates	v.	ทำงาน
+operating	adj.	ปฏิบัติการ (operating system = ระบบปฏิบัติการ)		Receiver Operating Characteristic = ROC
+operation	n.	การทำงาน
+optimize	v.	ทำให้เหมาะสมที่สุด
+or	conj.	หรือ
+organize|organized	v.	จัดลำดับ / จัดโครงสร้าง
+orientation	n.	ทิศทางการวางตัว (ของร่างกาย)
+other	adj.	อื่น
+our	pron.	ของเรา (คณะผู้วิจัย)
+outcome|outcomes	n.	ผลลัพธ์		health outcomes = ผลลัพธ์ทางสุขภาพ
+outperform|outperformed|outperforming	v.	ทำได้ดีกว่า / เหนือกว่า
+output	n.	ผลลัพธ์ / เอาต์พุต
+over	prep.	บน (ประมวลผลบนกระแสข้อมูล) / เหนือ / มากกว่า		"over continuous data streams" = บนกระแสข้อมูลต่อเนื่อง
+overall	adj.	โดยรวม
+overfitting	n.	การเรียนรู้เกิน (จำข้อมูลฝึกมากเกินจนทำนายข้อมูลใหม่ได้แย่)
+packet|packets	n.	แพ็กเก็ต (หน่วยข้อมูลที่ส่งผ่านการสื่อสาร)
+panhwarr	name	Panhwarr — ชื่อผู้วิจัย (งานอ้างอิง [13])
+paper	n.	บทความวิจัย	กระดาษ
+paradigm|paradigms	n.	กระบวนทัศน์ / แนวคิดหลัก (ของวิธีเรียนรู้)
+parameter|parameters	n.	พารามิเตอร์ / ค่าตัวแปร		gait parameters = ค่าตัวแปรการเดิน
+participant|participants	n.	ผู้เข้าร่วมการทดลอง		รวม 101 คน
+participation	n.	การมีส่วนร่วม
+particular	adj.	โดยเฉพาะ (in particular = โดยเฉพาะอย่างยิ่ง)
+particularly	adv.	โดยเฉพาะ
+partner	n.	พันธมิตร / หน่วยงานร่วม
+pas	abbr.	PAS — บริการวิเคราะห์รูปแบบ (Pattern Analyzer Service) ซอฟต์แวร์ที่รันแบบจำลองวิเคราะห์การเดินแบบเรียลไทม์
+patient|patients	n.	ผู้ป่วย
+pattern|patterns	n.	รูปแบบ
+people	n.	ผู้คน (older people = ผู้สูงอายุ)
+per	prep.	ต่อ
+percent	n.	เปอร์เซ็นต์
+perceptron	n.	เพอร์เซปตรอน — หน่วยพื้นฐานของโครงข่ายประสาทเทียม		Multi-layer Perceptron = MLP
+perform|performed|performing|performs	v.	ทำ / ดำเนินการ
+performance	n.	ประสิทธิภาพ (ของแบบจำลองหรือระบบ)	การแสดง
+periodically	adv.	เป็นระยะ ๆ
+persistent	adj.	ถาวร (persistent storage = การเก็บลงดิสก์ถาวร)
+person	n.	บุคคล
+personal	adj.	ส่วนบุคคล / ส่วนตัว		personal computer = คอมพิวเตอร์ส่วนบุคคล
+personalized	adj.	เฉพาะบุคคล
+perspective	n.	มุมมอง
+phase|phases	n.	ระยะ / ขั้นตอน
+physical	adj.	ทางกาย / กายภาพ
+physical-related	adj.	ที่เกี่ยวกับสมรรถภาพทางกาย
+physically	adv.	ทางร่างกาย
+physiological	adj.	ทางสรีรวิทยา (การทำงานของร่างกาย)
+pipeline	n.	ไปป์ไลน์ (ลำดับขั้นการประมวลผลข้อมูลต่อเนื่อง)	ท่อส่ง
+place|placed	v.	วาง / ติด
+placing	v.	ทำให้เกิด (placing pressure on = สร้างแรงกดดันต่อ)
+platform	n.	แพลตฟอร์ม (ระบบ/ชุดเครื่องมือ)
+play|plays	v.	มีบทบาท (play a role)
+point|points	n.	จุด (reference points = จุดอ้างอิง)
+poor	adj.	ไม่ดี / แย่	ยากจน	poor gait = การเดินผิดปกติ
+population	n.	ประชากร
+pose|posed	v.	ก่อให้เกิด (ความท้าทาย)
+position|positions	n.	ตำแหน่ง
+positioning	n.	การระบุตำแหน่ง		indoor positioning system = ระบบระบุตำแหน่งภายในอาคาร (คล้าย GPS ในอาคาร)
+positive	adj.	บวก (กรณีที่ทำนายว่าเป็นภาวะเปราะบาง)		positive frailty cases = รายที่มีภาวะเปราะบางจริง
+positives	n.	ผลบวก (false positives = ผลบวกลวง / เตือนผิด)
+postural	adj.	ด้านท่าทาง (postural balance = การทรงตัวของท่าทาง)
+potential	adj./n.	ที่อาจเกิดขึ้น / ศักยภาพ
+power	n.	แรง/กำลัง (push-off power = แรงถีบส่งตัวตอนออกก้าว)	อำนาจ / พลังงาน
+powerful	adj.	ทรงพลัง / มีประสิทธิภาพสูง
+practical	adj.	ใช้ได้จริง / เชิงปฏิบัติ
+precise	adj.	แม่นยำ
+precisely	adv.	อย่างแม่นยำ
+precision	n.	Precision — สัดส่วนที่ทำนายว่าเป็นบวกแล้วถูกจริง	ความเที่ยงตรง	ตัวชี้วัด ML ไม่ใช่แค่ "ความแม่นยำ" ทั่วไป
+predefined	adj.	ที่กำหนดไว้ล่วงหน้า
+predict	v.	ทำนาย
+prediction|predictions	n.	การทำนาย / ผลการทำนาย
+predictive	adj.	เชิงทำนาย
+preparation	n.	การเตรียม / การจัดทำ
+prepare	v.	เตรียม
+preprocessing	n.	การเตรียมข้อมูลเบื้องต้น (กรองสัญญาณรบกวนก่อนวิเคราะห์)
+present|presented|presents	v.	นำเสนอ / แสดง
+preserve|preserving	v.	รักษาไว้ / คงไว้
+pressure	n.	แรงกดดัน
+prevent	v.	ป้องกัน
+preventive	adj.	เชิงป้องกัน		preventive medicine = เวชศาสตร์ป้องกัน
+previous|previously	adj./adv.	ก่อนหน้า / ที่ผ่านมา
+primarily	adv.	เป็นหลัก / ส่วนใหญ่
+primary	adj.	หลัก
+prior	adj.	ก่อนหน้า (prior to = ก่อน)
+problem|problems	n.	ปัญหา
+procedure	n.	ขั้นตอน / กระบวนการ
+process	n.	กระบวนการ
+processed	v.	ประมวลผล
+processing	n.	การประมวลผล		stream processing = ประมวลผลข้อมูลทันทีขณะไหลเข้า ไม่ต้องเก็บก่อน
+processor	n.	หน่วยประมวลผล (CPU)
+produce|produced	v.	ให้ผล / สร้าง
+producer	n.	ผู้ผลิตข้อความ (producer = โปรแกรมที่ส่งข้อความเข้า MOM)	ผู้ผลิต / โปรดิวเซอร์	producer thread = เธรดที่จำลองผู้ใช้ส่งข้อความ
+program|programs	n.	โปรแกรม (exercise programs = โปรแกรมการออกกำลังกาย)
+progression	n.	การลุกลาม / การดำเนินไป (ของโรค)
+progressively	adv.	เพิ่มขึ้นเรื่อย ๆ
+project|projected	v.	คาดการณ์
+promoting	v.	ส่งเสริม
+propagate	v.	แพร่ต่อ / ส่งผลต่อเนื่องไปยังขั้นตอนถัดไป
+proportion	n.	สัดส่วน
+propose|proposed|proposes	v.	เสนอ / ที่นำเสนอ
+protection	n.	การคุ้มครอง / การปกป้อง
+protein	n.	โปรตีน
+protocol	n.	โปรโตคอล (ข้อกำหนดการสื่อสาร)
+prototype	n.	ต้นแบบ (ระบบที่สร้างขึ้นเพื่อทดลองใช้)
+provide|provided|provides|providing	v.	ให้ / จัดให้มี
+pruning	n.	การตัดแต่งกิ่ง (ตัดกิ่งต้นไม้ตัดสินใจที่ไม่จำเป็นออก ลด overfitting)	การตัดแต่งกิ่งไม้
+pseudocode	n.	รหัสเทียม (เขียนขั้นตอนอัลกอริทึมคล้ายโปรแกรม)		ดูรูปที่ 3
+psychological	adj.	ทางจิตใจ
+public	adj.	สาธารณะ (public health = สาธารณสุข)
+publication	n.	บทความที่ตีพิมพ์
+publish/subscribe	n.	Publish/Subscribe — รูปแบบการสื่อสารที่ผู้ส่งเผยแพร่ข้อความไปยังหัวข้อ และผู้รับสมัครรับหัวข้อนั้น
+published	adj.	ที่ตีพิมพ์
+purpose	n.	จุดประสงค์
+push-off	adj.	การถีบส่งตัว (ตอนปลายเท้าดันพื้นออกก้าว)		push-off power = แรงถีบส่งตัว ลดลงในผู้มีภาวะมวลกล้ามเนื้อน้อย
+put	v.	ใส่
+quality	n.	คุณภาพ (quality of life = คุณภาพชีวิต)
+query|queries	n./v.	คำค้น / ส่งคำค้นเพื่อดึงข้อมูล
+queue	n.	คิว (ที่พักข้อมูลรอประมวลผลตามลำดับ)
+quiet	adj.	นิ่ง (quiet standing = ยืนนิ่ง)	เงียบ
+radial	adj.	เชิงรัศมี (Radial Basis Function = RBF)
+ram	abbr.	RAM — หน่วยความจำหลัก
+ran	v.	รัน / ทำงาน (อดีตของ run)
+random	adj.	สุ่ม		Random Forest = ป่าสุ่ม; random feature selection = สุ่มเลือกคุณลักษณะในแต่ละจุดแบ่ง
+range	n.	ขอบเขต / หลากหลาย (a wide range of = หลากหลาย)
+rapid	adj.	รวดเร็ว
+rate|rates	n.	อัตรา		error rate = อัตราผิดพลาด; false positive rate = อัตราผลบวกลวง; step rate = อัตราการก้าว; learning rate = อัตราการเรียนรู้
+rather	adv.	แทนที่จะ (rather than)
+raw	adj.	ดิบ (ยังไม่ผ่านการประมวลผล)		raw data = ข้อมูลดิบ
+rbf	abbr.	RBF — ฟังก์ชันฐานรัศมี (Radial Basis Function) ชนิดเคอร์เนลของ SVM
+reach|reached	v.	ถึง / มาถึง (ขีดจำกัด)
+react	v.	ตอบสนอง
+read	v.	อ่าน
+real	adj.	จริง (real time = เวลาจริง)
+real-time	adj.	แบบเรียลไทม์ (ประมวลผลและตอบสนองทันทีขณะเกิดเหตุการณ์)
+real-world	adj.	ในโลกจริง / สภาพการใช้งานจริง
+recall	n.	Recall (ความไว) — สัดส่วนกรณีบวกจริงที่แบบจำลองตรวจพบได้	การระลึก / การเรียกคืนสินค้า	ตัวชี้วัด ML: recall สูง = พลาดคนเปราะบางน้อย
+receive|received|receiving	v.	รับ / ได้รับ
+receiver|receivers	n.	ตัวรับสัญญาณ		Receiver Operating Characteristic = ROC
+recent	adj.	ล่าสุด / เมื่อเร็ว ๆ นี้
+reception	n.	การรับ (ข้อความ / ข้อมูล)	งานเลี้ยงต้อนรับ / แผนกต้อนรับ
+recognize	v.	จดจำ / รู้จำ (รูปแบบ)
+recommend|recommended	v.	แนะนำ
+record|recorded|records	v.	บันทึก
+recovery	n.	การฟื้นตัว
+reduce|reduced|reduces|reducing	v.	ลด / ลดลง		reduced physiological reserves = ศักยภาพสำรองที่ลดลง
+reduced-error	adj.	แบบลดค่าความผิดพลาด (reduced-error pruning = วิธีตัดแต่งกิ่งแบบหนึ่งของ J48)
+reference|references	n.	การอ้างอิง / จุดอ้างอิง		reference points = จุดอ้างอิง (แองเคอร์)
+refer|referred	v.	เรียกว่า (referred to as)
+refinement	n.	การขัดเกลา (ภาษา)
+regression	n.	การถดถอย (logistic regression = การถดถอยโลจิสติก)
+regularity	n.	ความสม่ำเสมอ (step regularity = ความสม่ำเสมอของจังหวะก้าวซ้าย-ขวา)		สูตร (5) ในตาราง 1: 1 – |T_R − T_L| / max(T_R, T_L); ค่าใกล้ 1 = ก้าวสม่ำเสมอ
+relationship|relationships	n.	ความสัมพันธ์
+relatively	adv.	ค่อนข้าง
+relay	v.	ส่งต่อ
+reliability	n.	ความน่าเชื่อถือ (ของการสื่อสาร = สัดส่วนข้อความที่ส่งสำเร็จ; ของแบบจำลอง = ความคงเส้นคงวา)		communication reliability ≥ 99%
+reliable	adj.	น่าเชื่อถือ
+rely|relies	v.	อาศัย / พึ่งพา
+remain|remained	v.	ยังคง
+remaining	adj.	ที่เหลือ
+remote	adj.	ระยะไกล
+remotely	adv.	จากระยะไกล
+replace|replacing	v.	แทนที่
+report	n.	รายงาน
+reported	v.	รายงาน
+repository	n.	คลังเก็บข้อมูล		event repository = ที่เก็บเหตุการณ์/ประวัติ
+represent|represents|representing	v.	เป็นตัวแทน / แทน
+require|required|requiring	v.	ต้องการ / จำเป็นต้อง
+requirement|requirements	n.	ข้อกำหนด / ความต้องการของระบบ
+research	n.	งานวิจัย
+reserve|reserves	n.	ศักยภาพสำรอง (ทางสรีรวิทยา: ความสามารถสำรองของร่างกายในการรับมือความเครียด/ความเจ็บป่วย)	เงินสำรอง / การจอง	physiological reserves ลดลง = แกนกลางของนิยามภาวะเปราะบาง; ความแข็งแรงของกล้ามเนื้อคือศักยภาพสำรองหลัก
+resistance	n.	แรงต้าน (resistance training = การฝึกกล้ามเนื้อแบบมีแรงต้าน เช่น ยกน้ำหนัก)	การต่อต้าน / ความต้านทาน
+respectively	adv.	ตามลำดับ
+respect|respects	n.	ด้าน / แง่มุม (in several respects = ในหลายด้าน)	ความเคารพ
+response|responses	n.	การตอบสนอง (response time = เวลาตอบสนอง)
+responsibility	n.	ความรับผิดชอบ
+responsible	adj.	รับผิดชอบ
+responsive	adj.	ปรับตามหน้าจอ (responsive UI)
+rest	n.	ส่วนที่เหลือ	การพักผ่อน	"The rest of this paper" = เนื้อหาส่วนที่เหลือ
+restful	adj.	RESTful — รูปแบบเว็บเซอร์วิสแบบ REST
+result|results	n.	ผลลัพธ์
+resulting	adj./v.	ที่ได้ออกมา / ส่งผลให้ (resulting in)
+retaining	v.	ยังคงไว้
+retrieve	v.	ดึงข้อมูล / เรียกค้น
+revealed	v.	เผยให้เห็น / พบว่า
+reverse	v.	ย้อนกลับ (ทำให้อาการกลับดีขึ้น)
+review|reviewed|reviews	v.	ทบทวน / ตรวจทาน
+rf	abbr.	RF — Random Forest (ป่าสุ่ม) แบบจำลองที่ดีที่สุดในงานนี้
+risk|risks	n.	ความเสี่ยง
+rms	abbr.	RMS — รากที่สองของค่าเฉลี่ยกำลังสอง (Root Mean Square) ของความเร่ง สะท้อนความแรงของการเคลื่อนไหว		สูตร (4) ในตาราง 1
+robustness	n.	ความทนทาน (ผลคงที่แม้ข้อมูลมีสัญญาณรบกวน)
+roc	abbr.	ROC — กราฟแสดงอัตราผลบวกจริงเทียบอัตราผลบวกลวงที่ทุกเกณฑ์ (Receiver Operating Characteristic)
+role	n.	บทบาท
+room	n.	ห้อง
+room-level	adj.	ระดับห้อง (รู้แค่ว่าอยู่ห้องไหน)
+root	n.	ราก (root mean square = รากที่สองของค่าเฉลี่ยกำลังสอง)
+round	n.	รอบ (การทดสอบ)
+routine	adj.	ประจำวัน / ตามปกติ
+rtls	abbr.	RTLS — เซิร์ฟเวอร์ระบุตำแหน่งแบบเรียลไทม์ (Real-Time Location Server/System) คำนวณตำแหน่งแท็กจากค่า TDoA
+run	v.	รัน / ทำงาน (โปรแกรม)
+running	v.	ที่รันอยู่ / ทำงานอยู่ (โปรแกรม)	การวิ่ง	"server running RTLS software" = เซิร์ฟเวอร์ที่รันซอฟต์แวร์ RTLS

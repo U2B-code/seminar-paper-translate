@@ -1,0 +1,7 @@
+.DS_Store
+.claude/
+build/out/
+__pycache__/
+# reference screenshots used only during design
+Option Translate.png
+Theme Code Color.png

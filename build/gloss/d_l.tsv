@@ -1,0 +1,346 @@
+# forms(|)	pos	meaning in this paper	general meanings	note
+daily	adj.	ประจำวัน		activities of daily living = กิจวัตรประจำวัน
+dangerous	adj.	อันตราย
+data	n.	ข้อมูล
+database	n.	ฐานข้อมูล
+dataset	n.	ชุดข้อมูล		ในงานนี้มี 1,420 ตัวอย่าง
+decision	n.	การตัดสินใจ		Decision Tree = ต้นไม้ตัดสินใจ (แบบจำลอง ML)
+decline|declined	n./v.	การถดถอย / การเสื่อมลง; (v.) ลดลง	ปฏิเสธ	"functional decline" = ความสามารถของร่างกายถดถอย
+decrease|decreased	v.	ลดลง
+default	n.	ค่าเริ่มต้น (by default = โดยค่าเริ่มต้น)
+define|defined	v.	นิยาม / กำหนด
+definition	n.	นิยาม		case definition = เกณฑ์นิยามว่าใครเข้าข่ายเป็น "ราย" ของโรค
+delay	n.	การหน่วงเวลา		startup delay = เวลารอก่อนเริ่ม
+deliver|delivered	v.	ส่งถึง (ข้อความ)
+demographic	adj.	ทางประชากรศาสตร์ (อายุ เพศ ฯลฯ)		demographic shift = การเปลี่ยนโครงสร้างประชากร
+demonstrate|demonstrated|demonstrates|demonstrating	v.	แสดงให้เห็น / พิสูจน์ให้เห็น
+denote|denotes	v.	แทน / หมายถึง (ในสมการ)
+dependency	n.	ภาวะพึ่งพิง (ต้องพึ่งผู้อื่นในชีวิตประจำวัน)	การพึ่งพา (ในโปรแกรม)
+deploy|deployed	v.	ติดตั้งใช้งาน (นำระบบ/แบบจำลองไปใช้จริง) / ติดตั้ง (อุปกรณ์)	ส่งกำลังทหาร	"anchors deployed" = แองเคอร์ที่ติดตั้งไว้
+deployment	n.	การนำไปใช้งานจริง (deploy)		real-world deployment = ใช้งานจริงนอกห้องทดลอง
+depth	n.	ความลึก (ของต้นไม้ตัดสินใจ)		max depth 3 = แบ่งได้ไม่เกิน 3 ชั้น ลด overfitting
+derive|derived	v.	ได้มาจาก
+describe|described	v.	อธิบาย
+design|designed	n./v.	การออกแบบ / ออกแบบ
+designing	v.	การออกแบบ
+designate|designated	adj.	ที่กำหนดไว้
+detail|details	n.	รายละเอียด (in detail = โดยละเอียด)
+detailed	adj.	โดยละเอียด
+detect|detected|detecting|detects	v.	ตรวจจับ / ตรวจพบ
+detection	n.	การตรวจจับ		frailty detection = การตรวจจับภาวะเปราะบาง
+determine|determined|determines	v.	กำหนด / หาค่า / ตัดสินว่า
+develop|developed|developing	v.	พัฒนา / สร้าง; (โรค) เกิดขึ้น	ล้างฟิล์ม	"after conditions have already developed" = หลังจากโรคเกิดแล้ว
+development	n.	การพัฒนา
+device|devices	n.	อุปกรณ์
+diagnosis	n.	การวินิจฉัย
+difference	n.	ความแตกต่าง / ผลต่าง		Time Difference of Arrival = ผลต่างเวลาที่สัญญาณมาถึงแองเคอร์แต่ละตัว
+different	adj.	แตกต่าง
+disability	n.	ความพิการ / การสูญเสียความสามารถ
+disabled	adj.	ปิดการใช้งาน (ตัวเลือก)	พิการ	"reduced-error pruning disabled" = ปิดตัวเลือกนี้ ไม่ใช่ "พิการ"
+discriminative	adj.	ที่แยกแยะได้ (ความสามารถแยกกลุ่มออกจากกัน)	เลือกปฏิบัติ	discriminative performance = ความสามารถในการแยกคนเปราะบางกับไม่เปราะบาง
+discuss|discussed|discusses	v.	กล่าวถึง / อภิปราย
+disease	n.	โรค
+display|displayed|displays	v.	แสดง
+distance	n.	ระยะทาง		distance-based window = หน้าต่างข้อมูลที่ตัดตามระยะทาง (10 เมตร)
+distance-based	adj.	ที่อิงระยะทาง
+distinct	adj.	แตกต่าง / ชัดเจน
+distortion|distortions	n.	ความผิดเพี้ยน (ของสัญญาณ)
+divide|divided	v.	แบ่ง
+double-support	adj.	การรับน้ำหนักด้วยเท้าสองข้าง (double-support time = ช่วงที่เท้าทั้งสองแตะพื้นพร้อมกัน)		ผู้ที่กล้ามเนื้ออ่อนแรงจะมีช่วงนี้นานขึ้นเพื่อทรงตัว
+draft	n.	ฉบับร่าง
+drift	n.	การเลื่อนของค่า (sensor drift = ค่าที่เซนเซอร์วัดค่อย ๆ เพี้ยนไปตามเวลา)	ล่องลอย / ดริฟต์รถ
+dt	abbr.	DT — ต้นไม้ตัดสินใจ (Decision Tree)
+due	adj.	เนื่องจาก (due to = เนื่องจาก)
+duration	n.	ระยะเวลา
+during	prep.	ระหว่าง / ในช่วง
+dwin	var.	dWin — ตัวแปรหน้าต่างระยะทางแบบไม่ซ้อนทับ (distance window) ในรหัสเทียม		สะสมเหตุการณ์จนเดินครบ 10 เมตรจึงส่งผล
+dynamically	adv.	แบบพลวัต (ทำงานทันทีขณะข้อมูลไหลเข้า)
+dynamism	n.	ความกระฉับกระเฉง / ความมีพลวัต (ของการเดิน)
+each	det.	แต่ละ
+earlier	adj./adv.	ก่อนหน้า
+earliest	adj.	แรกสุด
+early	adj.	ตั้งแต่ระยะแรก / เนิ่น ๆ		early identification = การระบุได้ตั้งแต่เนิ่น ๆ
+easier	adj.	ง่ายกว่า
+economies	n.	เศรษฐกิจ
+edit|edited|editing	v.	แก้ไข
+effective	adj.	มีประสิทธิผล / ได้ผล
+effectively	adv.	อย่างมีประสิทธิภาพ / ได้ผล
+effect|effects	n.	ผลกระทบ
+efficient	adj.	มีประสิทธิภาพ
+efficiently	adv.	อย่างมีประสิทธิภาพ
+either	conj.	อย่างใดอย่างหนึ่ง (either ... or = ไม่ ... ก็ ...)
+elastic	adj.	ยืดหยุ่น
+elderly	adj./n.	ผู้สูงอายุ / สูงอายุ
+electrical	adj.	ทางไฟฟ้า
+electronic	adj.	อิเล็กทรอนิกส์		Electronic Medical Record = เวชระเบียนอิเล็กทรอนิกส์
+elevate|elevates	v.	เพิ่ม / ยกระดับ (ความเสี่ยง)
+embedded	adj.	ฝังอยู่ในตัว
+embedding	v.	การฝัง (ข้อมูลลงในแพ็กเก็ต)
+emerge|emerged	v.	เกิดขึ้น / กลายมาเป็น
+emit|emits	v.	ปล่อย / ส่ง (สัญญาณ)
+emphasize|emphasizes	v.	เน้น
+employ|employed|employing|employs	v.	ใช้ / นำมาใช้	จ้างงาน	ใน paper = "ใช้" ไม่ใช่ "จ้าง"
+enable|enabled|enables|enabling	v.	ทำให้ ... ได้ / ช่วยให้สามารถ
+encryption	n.	การเข้ารหัสข้อมูล
+end	n.	ปลาย / จุดสิ้นสุด (to this end = เพื่อการนี้)
+engage	v.	มีส่วนร่วม / ทำ (กิจกรรม)
+engagement	n.	การมีส่วนร่วม (ความเต็มใจใช้อุปกรณ์อย่างต่อเนื่อง)	การหมั้น
+engine	n.	เอนจิน (ซอฟต์แวร์แกนกลางที่ทำงานหลัก)	เครื่องยนต์	stream processing engine = ซอฟต์แวร์ประมวลผลกระแสข้อมูล
+enhance	v.	เพิ่ม / ยกระดับ / ปรับปรุง
+ensemble	n./adj.	การรวมกลุ่มแบบจำลอง (ensemble = รวมผลจากหลายแบบจำลอง)	วงดนตรี	Random Forest และ XGBoost เป็น ensemble ของต้นไม้
+ensure	v.	ทำให้มั่นใจ / รับประกัน
+enter|enters	v.	เข้าไป (ในพื้นที่)
+environment|environments	n.	สภาพแวดล้อม (พื้นที่ใช้งาน / สภาพแวดล้อมทดสอบ)		indoor environments = ภายในอาคาร; testing environment = เครื่องและซอฟต์แวร์ที่ใช้ทดสอบ
+equipped	adj.	ติดตั้ง ... ไว้ / มี ... ในตัว
+error|errors	n.	ความผิดพลาด / ข้อผิดพลาด		error rate = อัตราความผิดพลาด
+establish	v.	สร้าง / จัดตั้ง
+estimate	v.	ประมาณ / ประเมินค่า
+estimated	adj.	ประมาณ / โดยประมาณ
+estimation	n.	การประมาณค่า
+et	abbr.	et (al.) = และคณะ
+evaluate|evaluated|evaluates	v.	ประเมิน
+evaluation|evaluations	n.	การประเมิน / การประเมินผล
+even	adv.	แม้แต่ / แม้
+event|events	n.	เหตุการณ์ (ข้อมูลหนึ่งชิ้นในกระแสข้อมูล)	งานอีเวนต์	stream event = ข้อมูล 1 ชุดที่ไหลเข้ามา; step event = การก้าว 1 ครั้งที่ตรวจพบ
+every	det.	ทุก
+evidence	n.	หลักฐาน
+example|examples	n.	ตัวอย่าง
+exceed|exceeds|exceeding	v.	เกิน / สูงกว่า
+excellent	adj.	ดีเยี่ยม
+exchange	n.	การแลกเปลี่ยน
+execute|executed|executes	v.	รัน / ประมวลผล / ทำงาน (โปรแกรม)	ประหารชีวิต
+exercise|exercises	n.	การออกกำลังกาย / การฝึก
+exhibit|exhibited	v.	แสดง / มี (ลักษณะ)
+existing	adj.	ที่มีอยู่
+expect|expected	v.	คาดว่า
+experience|experiencing	v.	ประสบ / กำลังเผชิญ
+experiment	n.	การทดลอง
+experimental	adj.	เชิงทดลอง
+experimentation	n.	การทดลอง
+explain	v.	อธิบาย
+extend|extends	v.	ต่อยอด / ขยาย
+extract|extracted|extracting	v.	สกัด (คำนวณคุณลักษณะออกมาจากข้อมูลดิบ)
+extraction	n.	การสกัด (feature extraction = การสกัดคุณลักษณะ)
+extreme	adj.	สุดขั้ว (Extreme Gradient Boosting = XGBoost)
+f	label	(f) — รูปย่อยที่ 6
+f1-score	n.	F1-score — ค่าเฉลี่ยฮาร์มอนิกของ precision และ recall
+face	v.	เผชิญ
+facilitate|facilitates|facilitating	v.	อำนวยความสะดวก / ช่วยให้ง่ายขึ้น
+factor	n.	ค่าตัวประกอบ / ปัจจัย		confidence factor = ค่าพารามิเตอร์ของ J48
+factors	n.	ปัจจัย
+failure|failures	n.	ความล้มเหลว
+fair	adj.	ยุติธรรม
+fall|falls	n.	การหกล้ม	ฤดูใบไม้ร่วง / ตก	ในบริบทผู้สูงอายุ = การหกล้ม
+false	adj.	ลวง / เท็จ		false positive = ผลบวกลวง (ทำนายว่าเปราะบาง แต่จริง ๆ ไม่ใช่)
+fast	adj.	เร็ว
+fdmodel	var.	FDmodel — ตัวแปรแบบจำลองตรวจจับภาวะเปราะบาง (Frailty Detection model) ในรหัสเทียม
+feature|features	n.	คุณลักษณะ (ตัวแปรนำเข้าของแบบจำลอง ML) / ฟีเจอร์ (ความสามารถของแอป)	จุดเด่น / ใบหน้า	ส่วน 4 และ 6 = ตัวแปร ML (17 ตัวในตาราง 1); ส่วน 5 "main features of the client application" = ฟังก์ชันของแอป
+feedforward	adj.	ป้อนไปข้างหน้า (ข้อมูลไหลทางเดียวจากชั้นนำเข้าสู่ชั้นผลลัพธ์)
+fig|figure|figures	n.	รูป (รูปที่ ...)
+filter	n.	ตัวกรอง (สัญญาณ)		mean average filter = ตัวกรองค่าเฉลี่ยเพื่อลดสัญญาณรบกวน
+final	adj.	สุดท้าย
+finally	adv.	สุดท้าย
+first	adj./adv.	แรก / ประการแรก / ก่อน
+five	num.	ห้า
+fluctuation|fluctuations	n.	ความผันผวน (ค่าที่ขึ้นลงเร็ว ๆ)
+focus|focused|focuses|focusing	v.	มุ่งเน้น
+follow|followed|following	v.	ตามมา / ต่อจาก / ตามแนวทาง		"followed by" = รองลงมาคือ
+follows	v.	ดังนี้ (as follows = ดังต่อไปนี้)
+for	prep.	สำหรับ / เพื่อ / เป็นเวลา
+forest	n.	ป่า (ในชื่อ Random Forest = ป่าสุ่ม แบบจำลองที่รวมต้นไม้ตัดสินใจหลายต้น)
+forest-based	adj.	ที่ใช้ Random Forest
+form	v.	สร้าง / ประกอบเป็น	แบบฟอร์ม	"to form a feature vector" = ประกอบเป็นเวกเตอร์คุณลักษณะ
+formal	adj.	เชิงรูปแบบ (formal analysis = การวิเคราะห์เชิงรูปแบบ/สถิติ)
+formulation	n.	สมการ / รูปแบบทางคณิตศาสตร์
+forward|forwarded	v.	ส่งต่อ
+found	v.	พบ (อดีตของ find)	ก่อตั้ง
+four	num.	สี่
+fourth	adj.	ประการที่สี่
+frail	adj.	เปราะบาง / อ่อนแอ (ร่างกาย)
+frailty	n.	ภาวะเปราะบาง (ในผู้สูงอายุ) — ร่างกายมีศักยภาพสำรองลดลง เสี่ยงหกล้ม/เจ็บป่วยง่าย	ความอ่อนแอ	คำหลักของ paper; ไม่ใช่แค่ "อ่อนแอ" แต่เป็นภาวะทางเวชศาสตร์ผู้สูงอายุ (frailty syndrome)
+frailty-related	adj.	ที่เกี่ยวกับภาวะเปราะบาง
+frailtydetection	func.	frailtyDetection — ฟังก์ชันตรวจจับภาวะเปราะบางในรหัสเทียม (ถูกเรียกเมื่อมีเหตุการณ์เข้าคิว)
+framework	n.	กรอบงาน / เฟรมเวิร์ก
+freely	adv.	อย่างอิสระ
+frequency	n.	ความถี่		step frequency = จำนวนก้าวต่อวินาที; sampling frequency = จำนวนครั้งที่วัดต่อวินาที (10 Hz)
+from	prep.	จาก
+full	adj.	เต็ม / ทั้งหมด
+function	n.	ฟังก์ชัน (ของโปรแกรม) / การทำหน้าที่ (ของร่างกาย)		"physical function" = สมรรถภาพทางกาย; "tracking function" = ฟังก์ชันในแอป
+functional	adj.	ด้านการทำหน้าที่ (ของร่างกาย)		functional decline = ความสามารถในการใช้ชีวิตถดถอย
+fundamentally	adv.	โดยพื้นฐาน
+further	adj./adv.	เพิ่มเติม / ต่อไป / ยิ่งขึ้น
+furthermore	adv.	นอกจากนี้
+future	n.	อนาคต
+gait	n.	การเดิน / ลักษณะท่าเดิน	(ม้า) ท่าวิ่ง	คำหลัก: gait analysis = การวิเคราะห์การเดิน; gait speed = ความเร็วการเดิน
+gait-related	adj.	ที่เกี่ยวกับการเดิน		gait-related features = คุณลักษณะการเดิน 5 ตัว
+gamma	n.	gamma — พารามิเตอร์ของเคอร์เนล RBF (กำหนดว่าจุดข้อมูลแต่ละจุดมีอิทธิพลกว้างแค่ไหน)
+gb	abbr.	GB — กิกะไบต์
+gemini	name	Gemini — โมเดล AI ของ Google
+general-purpose	adj.	อเนกประสงค์ / ใช้งานทั่วไป
+generalization	n.	ความสามารถในการทำนายข้อมูลใหม่ (generalization)	การเหมารวม	แบบจำลองที่ generalize ดี = ทำงานได้ดีกับข้อมูลที่ไม่เคยเห็น
+generally	adv.	โดยทั่วไป
+generate|generated|generates	v.	สร้าง / สร้างขึ้น
+geo-fencing	n.	การกำหนดเขตพื้นที่เสมือน (แจ้งเตือนเมื่อคนเข้า/ออกพื้นที่ที่กำหนด)
+ghz	abbr.	GHz — กิกะเฮิรตซ์ (ความเร็วสัญญาณนาฬิกา CPU)
+gib	abbr.	GiB — กิบิไบต์ (≈1.07 GB)
+given	prep.	เนื่องจาก / เมื่อพิจารณาว่า	ที่ได้รับ	"Given the importance of..." = เนื่องจาก ... มีความสำคัญ
+global	adj.	ทั่วโลก
+globally	adv.	ทั่วโลก
+go	v.	ไป (ใน Timed Up and Go = การทดสอบลุกเดินไปกลับ)
+good	adj.	ดี
+gradient	n.	เกรเดียนต์ (Gradient Boosting = บูสติงที่ใช้เกรเดียนต์ลดค่าผิดพลาด)
+grammar	n.	ไวยากรณ์
+great	adj.	ยิ่งใหญ่ / อย่างดี
+greene	name	Greene — ชื่อผู้วิจัย (งานอ้างอิง [8])
+grounded	adj.	ตั้งอยู่บน (grounded in = มีรากฐานจาก)
+group|groups	n.	กลุ่ม		กลุ่มผู้เข้าร่วม YA / HOA / OAM
+growth	n.	การเติบโต / การเพิ่มขึ้น
+had	v.	มี (อดีตของ have)
+handle	v.	รับมือ / จัดการ / รองรับ
+handling	n.	การจัดการ / การรองรับ
+hardware	n.	ฮาร์ดแวร์
+has|have	v.	มี / ได้ (ใน present perfect)
+hdd	abbr.	HDD — ฮาร์ดดิสก์จานหมุน
+health	n.	สุขภาพ
+healthcare	n.	การดูแลสุขภาพ / บริการสุขภาพ
+healthrelated|health-related	adj.	ที่เกี่ยวกับสุขภาพ
+healthy	adj.	สุขภาพดี
+helping	v.	ช่วย
+hidden	adj.	ซ่อน (hidden layer = ชั้นซ่อนของโครงข่ายประสาทเทียม)
+high	adj.	สูง
+high-frequency	adj.	ความถี่สูง (สัญญาณรบกวนที่เปลี่ยนเร็ว)
+high-volume	adj.	ปริมาณมาก
+higher|highest	adj.	สูงกว่า / สูงที่สุด
+highly	adv.	อย่างมาก / สูง
+historical	adj.	ย้อนหลัง (ข้อมูลในอดีต)	ทางประวัติศาสตร์
+history	n.	ประวัติ (location history = ประวัติตำแหน่ง)
+hoa	abbr.	HOA — ผู้สูงอายุที่สุขภาพดี (Healthy Older Adults) 42 คน		มักถูกสับสนกับ OAM เพราะการเดินคล้ายกัน
+hospitalization	n.	การต้องเข้ารักษาตัวในโรงพยาบาล
+how	adv.	อย่างไร / วิธีที่
+however	adv.	อย่างไรก็ตาม
+hyperparameter|hyperparameters	n.	ไฮเปอร์พารามิเตอร์ — ค่าที่ผู้วิจัยตั้งก่อนฝึกแบบจำลอง (เช่น จำนวนต้นไม้ อัตราการเรียนรู้)		ต่างจาก parameter ที่แบบจำลองเรียนรู้เอง
+hz	abbr.	Hz — เฮิรตซ์ (ครั้งต่อวินาที)		10 Hz = วัดค่า 10 ครั้งต่อวินาที
+i.k	abbr.	I.K. — อักษรย่อชื่อผู้เขียน Ittipong Khemapech
+i5	name	Intel Core i5 — รุ่นของหน่วยประมวลผล
+idea	n.	แนวคิด
+identification	n.	การระบุ / การบ่งชี้		early identification = การระบุได้เร็ว
+identified	v.	ระบุ / ชี้ว่า
+identify|identifying	v.	ระบุ / บ่งชี้ / จำแนก
+if	conj.	ถ้า / หาก
+illustrate|illustrated|illustrates	v.	แสดง (ด้วยรูป)
+imbalanced	adj.	ไม่สมดุล (จำนวนข้อมูลแต่ละคลาสต่างกันมาก)		ทำให้ accuracy หลอกตา
+immediately	adv.	ทันที
+impair	v.	ทำให้บกพร่อง / เสื่อม
+impaired	adj.	บกพร่อง
+impairment	n.	ความบกพร่อง
+implement|implemented|implements	v.	นำไปใช้ / พัฒนา (เป็นโปรแกรม) / ดำเนินการ		"implemented in Java" = เขียนด้วย Java; "implement interventions" = ให้การดูแล
+implementation	n.	การพัฒนาระบบ / การนำไปใช้
+importance	n.	ความสำคัญ
+important	adj.	สำคัญ
+improve|improved|improves|improving	v.	ปรับปรุง / เพิ่ม / ยกระดับ
+in	prep.	ใน
+inbound	adj.	ขาเข้า		inbound queue = คิวขาเข้าที่เหตุการณ์รอประมวลผล
+include|included|including	v.	รวมถึง / ได้แก่
+incoming	adj.	ที่เข้ามา
+incorporating	v.	การรวมเข้า / ผนวก
+increase|increased|increases|increasing	v./n.	เพิ่มขึ้น
+increasingly	adv.	มากขึ้นเรื่อย ๆ
+independence	n.	การพึ่งพาตนเองได้
+independently	adv.	ได้ด้วยตนเอง
+index	n.	ดัชนี (time index = ลำดับเวลาของตัวอย่าง)
+indicate|indicates|indicating	v.	บ่งชี้ / แสดงว่า
+indicator	n.	ตัวบ่งชี้
+individual|individuals	n./adj.	บุคคล / แต่ละราย; (adj.) เดี่ยว		"individual learning approaches" = แบบจำลองเดี่ยว (ไม่ใช่ ensemble)
+indoor	adj.	ภายในอาคาร
+inertial	adj.	เฉื่อย (inertial sensor = เซนเซอร์วัดความเร่ง/การหมุน เช่น IMU)
+inference	n.	การอนุมาน (ขั้นที่แบบจำลองที่ฝึกแล้วทำนายข้อมูลใหม่)	การอนุมานเชิงตรรกะ	inference phase = ระยะใช้งานแบบจำลองทำนายผลจริง
+information	n.	ข้อมูล / สารสนเทศ
+infrastructure	n.	โครงสร้างพื้นฐาน		location infrastructure = อุปกรณ์แองเคอร์ที่ติดตั้งเพื่อระบุตำแหน่ง
+inherently	adv.	โดยธรรมชาติ / โดยเนื้อแท้
+initialization	n.	การเริ่มต้น / การตั้งค่าเริ่มต้น
+initialize|initialized	v.	สร้างและตั้งค่าเริ่มต้น
+injury|injuries	n.	การบาดเจ็บ
+innovative	adj.	เป็นนวัตกรรม / แบบใหม่
+inposec	name	InPoSEC — ชื่อแอปพลิเคชันเว็บของระบบ (ฝั่งผู้ดูแล)
+input|inputs	n.	ข้อมูลนำเข้า / อินพุต
+insole|insoles	n.	แผ่นรองพื้นรองเท้า
+install|installed	v.	ติดตั้ง
+instance|instances	n.	ตัวอย่างข้อมูล (1 แถวในชุดข้อมูล = 1 feature vector)	กรณี / ตัวอย่าง	ในงานนี้ 1 instance = การเดิน 10 เมตร 1 ช่วง; ทั้งหมด 1,420 instances
+instant	adj.	ทันที
+instead	adv.	แทน (instead of = แทนที่จะ)
+instruct|instructed	v.	แนะนำ / สั่งให้
+integrate|integrated|integrates|integrating	v.	ผสาน / รวมเข้ากับ / ทำงานร่วมกับ
+intel	name	Intel — บริษัทผลิต CPU
+interaction|interactions	n.	การทำงานร่วมกัน / ปฏิสัมพันธ์
+interconnected	adj.	ที่เชื่อมต่อกัน
+interest	n.	ความสนใจ (area of interest = พื้นที่ที่ต้องการติดตาม)	ดอกเบี้ย
+interface	n.	ส่วนติดต่อ (user interface = หน้าจอผู้ใช้)
+interference	n.	การรบกวน (ทางไฟฟ้า)
+internet	n.	อินเทอร์เน็ต
+interpretability	n.	ความสามารถในการตีความ (เข้าใจได้ว่าแบบจำลองตัดสินอย่างไร)
+intervention|interventions	n.	การดูแล/รักษาเพื่อป้องกันหรือแก้ไข (มาตรการทางสุขภาพ)	การแทรกแซง	preventive interventions = มาตรการป้องกัน เช่น ออกกำลังกาย โภชนาการ
+into	prep.	เข้าไปใน / เป็น (transform into = แปลงเป็น)
+introduce|introduced|introduces|introducing	v.	นำเสนอ / แนะนำ
+intrusiveness	n.	ความรบกวน/เกะกะผู้ใช้ (ของอุปกรณ์)
+investigate|investigated	v.	ศึกษา / ตรวจสอบ
+investigation	n.	การสืบค้น/ดำเนินการวิจัย (บทบาทผู้เขียน)
+involve|involved	v.	เกี่ยวข้อง
+issue|issues	n.	ปัญหา / ประเด็น
+it|its	pron.	มัน / สิ่งนั้น / ของมัน
+iteratively	adv.	ซ้ำ ๆ เป็นรอบ ๆ
+j48	name	J48 — อัลกอริทึม C4.5 ใน WEKA (ต้นไม้ตัดสินใจ)
+java	name	Java — ภาษาโปรแกรม
+javascript	name	JavaScript — ภาษาโปรแกรมบนเว็บ
+jeann`es|jeannès	name	Jeannès — ชื่อผู้วิจัย (งานอ้างอิง [1])
+jmeter	name	JMeter — ซอฟต์แวร์โอเพนซอร์สทดสอบภาระงาน (Apache)
+joint	n.	ข้อต่อ (ของร่างกาย)	ร่วม
+jvm	abbr.	JVM — Java Virtual Machine (โปรแกรมรันภาษา Java)
+kaur	name	Kaur — ชื่อผู้วิจัย (งานอ้างอิง [9])
+kernel	n.	เคอร์เนล — ฟังก์ชันที่ SVM ใช้แปลงข้อมูลไปมิติสูงเพื่อแบ่งกลุ่มแบบไม่เป็นเชิงเส้น	แกนกลาง OS	RBF kernel = เคอร์เนลแบบฟังก์ชันฐานรัศมี
+key	adj.	สำคัญ / หลัก	กุญแจ
+kinect	name	Kinect — กล้องตรวจจับความลึกและโครงกระดูกของ Microsoft
+kinematic	adj.	ทางจลนศาสตร์ (การเคลื่อนไหว: มุม ความเร็ว ตำแหน่ง)
+knowledge	n.	ความรู้
+known	adj.	เรียกว่า (known as = ที่รู้จักกันในชื่อ)
+label|labels	n.	ป้ายกำกับ (คลาสที่ถูกต้องของข้อมูลฝึก)
+language	n.	ภาษา
+lasting	adj.	ใช้เวลา / ยาวนาน
+later	adv.	ภายหลัง / ต่อไป
+latest	adj.	ล่าสุด
+latter	n.	อย่างหลัง / กลุ่มหลัง
+layer|layers	n.	ชั้น (ของโครงข่ายประสาทเทียม)
+leading	v.	นำไปสู่ / ส่งผลให้ (leading to)
+leaf	n.	ใบ (โหนดปลายสุดของต้นไม้ตัดสินใจ ซึ่งให้ผลการทำนาย)	ใบไม้	minimum instances per leaf = จำนวนตัวอย่างขั้นต่ำในใบ ป้องกันต้นไม้แตกกิ่งละเอียดเกิน
+learn|learned	v.	เรียนรู้
+learning	n.	การเรียนรู้ (ของเครื่อง)		learning rate = อัตราการเรียนรู้ (ขนาดก้าวการปรับน้ำหนัก)
+learning-based|learning–based	adj.	ที่ใช้การเรียนรู้ (ของเครื่อง)
+least	adj.	น้อยที่สุด (at least = อย่างน้อย)
+length	n.	ความยาว		step length = ความยาวก้าว
+less	adj.	น้อยกว่า
+leverage|leverages	v.	ใช้ประโยชน์จาก
+life	n.	ชีวิต (quality of life = คุณภาพชีวิต)
+lightweight	adj.	ขนาดเล็ก / ใช้ทรัพยากรน้อย (ซอฟต์แวร์)	น้ำหนักเบา
+like	prep.	เหมือน / คล้าย		threshold-like = มีลักษณะแบบขีดแบ่ง
+likelihood	n.	ความน่าจะเป็น / โอกาส
+likely	adv.	น่าจะ
+limitation|limitations	n.	ข้อจำกัด
+limited	v.	จำกัด
+line	name	LINE — แอปแชต (ใช้ส่งการแจ้งเตือนถึงผู้ดูแล)	เส้น
+list	n.	รายการ
+living	n.	การดำรงชีวิต (activities of daily living = กิจวัตรประจำวัน)
+load	n.	ภาระงาน (ปริมาณงานที่ระบบต้องรับ)	บรรทุก	load testing = ทดสอบภาระงาน
+local	adj.	ภายใน (ติดตั้งที่สถานที่ ไม่ใช่บนคลาวด์)	ท้องถิ่น	local server = เซิร์ฟเวอร์ที่ศูนย์ดูแลผู้สูงอายุ
+localization	n.	การระบุตำแหน่ง	การแปลภาษา/ปรับตามท้องถิ่น	ในงานนี้ = การหาตำแหน่ง ไม่ใช่การแปลภาษา
+location|locations	n.	ตำแหน่ง
+location-based	adj.	ที่อิงตำแหน่ง
+log	n.	บันทึก (activity log = บันทึกกิจกรรม)	ท่อนไม้
+logistic	adj.	โลจิสติก (logistic regression = การถดถอยโลจิสติก ใช้ทำนายความน่าจะเป็น)	โลจิสติกส์ (ขนส่ง)
+long-term	adj.	ระยะยาว
+longer	adj.	นานขึ้น / ยาวขึ้น
+loss	n.	การสูญเสีย		weight loss = น้ำหนักลด
+low	adj.	ต่ำ
+low-cost	adj.	ต้นทุนต่ำ
+low-dimensional	adj.	มีจำนวนมิติ (ตัวแปร) น้อย		ในงานนี้ใช้คุณลักษณะการเดินเพียง 5 ตัว
+low-latency	adj.	ความหน่วงต่ำ (ตอบสนองเร็ว)
+lowest	adj.	ต่ำที่สุด
+lying	v.	การนอน (ท่าทาง)	การโกหก	ในรายการกิจกรรม = การนอนราบ
